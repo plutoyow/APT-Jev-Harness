@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 704" width="900" height="704" role="img" aria-labelledby="title desc" lang="zh-CN">
+  <title id="title">APT-Jev Harness 日志研判流程</title>
+  <desc id="desc">日志校验后按行为模板、序列和实体历史基线筛选。APT-Jev 决策与多源事务关联结果交由 Harness 复核，按组交付证据，按需接入 ALM-V1.0。</desc>
+  <rect width="900" height="704" rx="18" fill="#f7f9fc"/>
+  <g fill="none" stroke="#536c89" stroke-width="2" stroke-linejoin="round">
+    <path id="A-B" d="M450 72V104"/>
+    <path id="B-C" d="M350 158V183H227V209"/>
+    <path id="B-D" d="M550 158V183H673V209"/>
+    <path id="D-C" d="M484 240H418"/>
+    <path id="C-E" d="M227 269V309"/>
+    <path id="D-F" d="M673 269V309"/>
+    <path id="E-G" d="M227 371V393H350V413"/>
+    <path id="F-G" d="M673 371V393H550V413"/>
+    <path id="G-H" d="M450 473V505"/>
+    <path id="H-I" d="M350 559V587H227V624"/>
+    <path id="H-J" d="M550 559V587H673V624" stroke-dasharray="6 5"/>
+  </g>
+  <g fill="#536c89">
+    <path d="M450 105l-5 -10h10Z"/>
+    <path d="M227 210l-5 -10h10Z"/>
+    <path d="M673 210l-5 -10h10Z"/>
+    <path d="M418 240l10 -5v10Z"/>
+    <path d="M227 310l-5 -10h10Z"/>
+    <path d="M673 310l-5 -10h10Z"/>
+    <path d="M350 414l-5 -10h10Z"/>
+    <path d="M550 414l-5 -10h10Z"/>
+    <path d="M450 506l-5 -10h10Z"/>
+    <path d="M227 625l-5 -10h10Z"/>
+    <path d="M673 625l-5 -10h10Z"/>
+  </g>
+  <g stroke-width="1.6" stroke="#9eafc4" fill="white">
+    <rect id="A" x="206" y="20" width="488" height="52" rx="11"/>
+    <rect id="B" x="206" y="106" width="488" height="52" rx="11"/>
+    <rect id="C" x="38" y="211" width="378" height="58" rx="11" fill="#e6efff" stroke="#87aae2"/>
+    <rect id="D" x="484" y="211" width="378" height="58" rx="11" fill="#e6efff" stroke="#87aae2"/>
+    <rect id="E" x="38" y="311" width="378" height="60" rx="11" fill="#234c96" stroke="#234c96"/>
+    <rect id="F" x="484" y="311" width="378" height="60" rx="11" fill="#e6efff" stroke="#87aae2"/>
+    <rect id="G" x="206" y="415" width="488" height="58" rx="11" fill="#125c63" stroke="#125c63"/>
+    <rect id="H" x="206" y="507" width="488" height="52" rx="11" fill="#dff4f0" stroke="#70b9ab"/>
+    <rect id="I" x="38" y="626" width="378" height="54" rx="11"/>
+    <rect id="J" x="484" y="626" width="378" height="54" rx="11" stroke-dasharray="6 4"/>
+  </g>
+  <g font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="20" font-weight="500" text-anchor="middle" fill="#152f4e">
+    <text x="450" y="53">主机事件 · 系统审计 · 网络遥测</text>
+    <text x="450" y="139">输入校验 · 脱敏 · 时间排序</text>
+    <text x="227" y="247">行为模板与序列筛选</text>
+    <text x="673" y="247">实体历史与行为基线</text>
+    <text x="227" y="348" fill="white" font-weight="700">APT-Jev 单条日志决策</text>
+    <text x="673" y="348">进程、审计与网络事务关联</text>
+    <text x="450" y="451" fill="white" font-weight="700">Harness 多源证据复核</text>
+    <text x="450" y="540">分组交付 · 证据引用 · 完整性校验</text>
+    <text x="227" y="660">分析人员与安全运营平台</text>
+    <text x="673" y="660">ALM-V1.0 深度研判</text>
+    <text x="613" y="579" font-size="16" fill="#395677">按需接入</text>
+  </g>
+</svg>
