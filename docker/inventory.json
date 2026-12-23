@@ -1,7 +1,10 @@
 {
-  "image": "apt-jev-runtime:1.0.0",
-  "id": "sha256:947a2c16f007faa756b4b6dda0171674b715ff75e572c9f32ac73a29d28bb4b7",
-  "size_bytes": 5580709053,
+  "image": "ghcr.io/plutoyow/apt-jev-runtime:1.0.0",
+  "id": "sha256:6cf6df76c17273b0092d2da49bffd7a3ab6f73cba97d6efa73c6539916c754ec",
+  "registry_manifest_digest": "sha256:3b0316ba2b7ad9632ce5eaecdba691053e3de1ab5cceb4b01864b8a26aa98681",
+  "notices": "/usr/local/share/apt-jev/THIRD_PARTY_NOTICES.md",
+  "harness_revision": "b99983e020b4bd6ad3e8c19d890eab0d7814268e",
+  "size_bytes": 5567846498,
   "architecture": "amd64",
   "os": "linux",
   "base_id": "sha256:86f1a8d7b38e7a014c249cf2ca573c8ff7ce3cca128c5c06dcee758813726f90",

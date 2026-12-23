@@ -4,8 +4,8 @@ set -euo pipefail
 umask 077
 app=$(cd -- "$(dirname -- "$0")/.." && pwd -P)
 model=${APT_JEV_MODEL:-"$app/../model"}
-image=apt-jev-runtime:1.0.0
-image_id=sha256:947a2c16f007faa756b4b6dda0171674b715ff75e572c9f32ac73a29d28bb4b7
+image=ghcr.io/plutoyow/apt-jev-runtime:1.0.0
+image_id=sha256:6cf6df76c17273b0092d2da49bffd7a3ab6f73cba97d6efa73c6539916c754ec
 usage(){
   cat <<'EOF'
 apt-jev preflight|selftest|validate|prepare|run|status|verify|pause [options]

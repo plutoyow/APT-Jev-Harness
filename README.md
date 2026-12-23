@@ -111,18 +111,57 @@ python3 examples/alm_input.py --demo
 {"source":"linux.syslog","log":"2025-01-01T00:00:03Z node-a scheduler[40]: health check complete"}
 ```
 
-### 3. 离线部署与批量运行
+### 3. 部署与批量运行
 
-本仓库提供框架源码、运行配置、关联分析组件与合成示例。完整运行还需要下列资源。
+[APT-Jev Harness](https://github.com/plutoyow/APT-Jev-Harness) 提供日志预筛、模型调用和证据关联代码。[GHCR 运行镜像](https://github.com/users/plutoyow/packages/container/package/apt-jev-runtime) 提供匹配的运行环境。启动脚本将本地代码、模型和日志挂载到容器，按[镜像清单](docker/inventory.json)校验镜像 ID。处理日志时容器禁用网络，启动脚本不会自动下载依赖。
 
 | 组件 | 部署要求 |
 |---|---|
-| 决策模型 | 从 Hugging Face 的 [APT-Jev](https://huggingface.co/plutoyo-o/APT-Jev) 模型仓库取得完整权重、配置与分词器 |
-| JevHarness 运行时 | 按[组件说明](NOTICE.md)准备匹配版本的授权本地副本 |
-| 容器与主机 | Linux x86-64、Docker Engine、NVIDIA Container Toolkit、匹配的 CUDA 驱动和[指定镜像](docker/inventory.json)。镜像单独提供，启动程序按镜像 ID 校验 |
+| 主机 | Linux x86-64、Bash、Python 3.10 及以上版本、Docker Engine、NVIDIA Container Toolkit 和兼容 CUDA 13.0 的 NVIDIA 驱动 |
 | 推理资源 | 一张支持 BF16 的独占空闲显卡，至少 20,000 MiB 可用显存。另行预留输入、临时文件与输出空间 |
+| 决策模型 | 从 Hugging Face 下载完整的 [APT-Jev](https://huggingface.co/plutoyo-o/APT-Jev/tree/main) 模型仓库，包含权重、分词器、校验清单和示例 |
+| JevHarness 运行时 | 按[组件说明](NOTICE.md)取得指定版本的 4 个上游文件，保留 `auto_jev/` 目录结构 |
 
-将下列路径替换为本机目录，并预先导入匹配镜像。示例采用[合成日志](examples/events.jsonl)，执行前确认 GPU 0 已分配且空闲。
+模型权重和上述 4 个文件均需单独准备。镜像随附的 NVIDIA 运行库仅供本应用在 NVIDIA GPU 系统上使用，具体许可和对应源码信息见[第三方组件说明](docker/THIRD_PARTY_NOTICES.md)。
+
+#### 3.1 获取运行镜像
+
+首次部署时，在联网的 Linux 主机上执行以下命令。已获取源码时可直接进入仓库根目录，从设置 `IMAGE` 开始执行。
+
+```bash
+set -eu
+git clone https://github.com/plutoyow/APT-Jev-Harness.git
+cd APT-Jev-Harness
+IMAGE=ghcr.io/plutoyow/apt-jev-runtime:1.0.0
+docker pull --platform linux/amd64 "$IMAGE"
+EXPECTED="$(python3 -c 'import json; print(json.load(open("docker/inventory.json"))["id"])')"
+test "$(docker image inspect --format '{{.Id}}' "$IMAGE")" = "$EXPECTED"
+docker run --rm --pull never --network none "$IMAGE"
+```
+
+最后一条命令显示命令行帮助，无需 GPU。联网主机直接运行时可跳至 3.3。
+
+#### 3.2 转入离线环境
+
+在联网主机的仓库根目录导出镜像和校验文件。请将归档保存在仓库目录之外。
+
+```bash
+set -eu
+docker save -o ../apt-jev-runtime-1.0.0.tar ghcr.io/plutoyow/apt-jev-runtime:1.0.0
+(cd .. && sha256sum apt-jev-runtime-1.0.0.tar > apt-jev-runtime-1.0.0.tar.sha256)
+```
+
+将归档、校验文件、Harness 源码、完整模型目录和授权依赖分别转入内网。在存放归档的目录执行以下命令。
+
+```bash
+set -eu
+sha256sum -c apt-jev-runtime-1.0.0.tar.sha256
+docker load -i apt-jev-runtime-1.0.0.tar
+```
+
+#### 3.3 校验与运行
+
+从 Harness 仓库根目录执行。将示例路径替换为本机目录，`JEVHARNESS_DIR` 指向包含 `auto_jev/` 的父目录。前五项检查无需 GPU。
 
 ```bash
 set -eu
@@ -134,6 +173,12 @@ OUT="$(mktemp -d)"
 ./deploy/apt-jev selftest --output "$OUT"
 ./deploy/apt-jev preflight --output "$OUT"
 ./deploy/apt-jev validate --input "$PWD/examples" --output "$OUT"
+```
+
+在同一终端中确认 GPU 0 已分配且空闲，然后对[合成日志](examples/events.jsonl)运行推理并校验交付结果。
+
+```bash
+set -eu
 ./deploy/apt-jev run --input "$PWD/examples" --output "$OUT" --run-id demo --workers 1 --gpu 0
 ./deploy/apt-jev verify --output "$OUT" --run-id demo
 cat "$OUT/work/demo/complete.json"
