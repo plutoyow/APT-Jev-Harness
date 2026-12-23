@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+._*
+.DS_Store
+.env
+*.safetensors
+*.tar
+logs/
+work/
+tmp/
+output/
+results/
+private/
+
+# Supplied privately from an authorized upstream copy
+/src/upstream/auto_jev/

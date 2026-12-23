@@ -1,0 +1,6 @@
+{"source":"linux.syslog","log":"2025-01-01T00:00:03Z node-a scheduler[40]: health check complete","sid":"demo-sys-3","stream":1}
+{"source":"linux.audit","log":"type=SYSCALL msg=audit(1735689601.125:301): syscall=59 success=yes pid=501 ppid=100 uid=1000 comm=\"date\" exe=\"/usr/bin/date\"","sid":"demo-audit-1","stream":2}
+{"source":"linux.audit","log":"type=EXECVE msg=audit(1735689601.125:301): argc=1 a0=\"date\"","sid":"demo-audit-2","stream":2}
+{"source":"linux.syslog","log":"2025-01-01T00:00:02Z node-a updater[22]: refresh completed token=demo-value","sid":"demo-sys-2","stream":1}
+{"source":"zeek.dns","log":"{\"ts\":1735689600.5,\"uid\":\"DemoDns1\",\"id.orig_h\":\"192.0.2.10\",\"id.resp_h\":\"192.0.2.53\",\"id.resp_p\":53,\"proto\":\"udp\",\"query\":\"local.example.invalid\",\"qtype_name\":\"A\",\"rcode_name\":\"NOERROR\",\"answers\":[\"192.0.2.8\"]}","sid":"demo-dns-1","stream":3}
+{"source":"linux.syslog","log":"2025-01-01T00:00:04Z node-a cron[17]: completed daily report","stream":1}

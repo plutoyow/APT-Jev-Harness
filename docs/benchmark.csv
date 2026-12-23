@@ -1,0 +1,5 @@
+dataset,stage,recall,fpr,attack_step_coverage,model_input_reduction,output_reduction
+apt,after_review,99.243%,2.789%,100.00%,80.61%,97.17%
+ludus,after_review,99.744%,7.125%,100.00%,70.95%,92.80%
+all,after_review,99.576%,4.894%,100.00%,75.92%,95.05%
+all,before_review,96.926%,9.571%,98.51%,75.92%,90.38%

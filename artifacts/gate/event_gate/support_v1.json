@@ -1,0 +1,18 @@
+{
+  "fingerprint": {
+    "adapter": "4207e7d3fe608ee4cf4866378fbdc9293965988f935ede693c2da4844e75315e",
+    "bits": 64,
+    "probe": 1718434732672507059,
+    "python": "3.10.12",
+    "seed": "42"
+  },
+  "sha256": "9df5a790739114d0c1dd475c49058b1a8c7f28039ea150b0580a5bcf1b5f27db",
+  "support_fields": [
+    "kind",
+    "family",
+    "common",
+    "fine",
+    "actor",
+    "object"
+  ]
+}

@@ -1,0 +1,94 @@
+#!/usr/bin/env bash
+# Launch the local, versioned runtime without pulling images or model files.
+set -euo pipefail
+umask 077
+app=$(cd -- "$(dirname -- "$0")/.." && pwd -P)
+model=${APT_JEV_MODEL:-"$app/../model"}
+image=apt-jev-runtime:1.0.0
+image_id=sha256:947a2c16f007faa756b4b6dda0171674b715ff75e572c9f32ac73a29d28bb4b7
+usage(){
+  cat <<'EOF'
+apt-jev preflight|selftest|validate|prepare|run|status|verify|pause [options]
+  --input PATH        JSONL file or directory (default: synthetic examples)
+  --output PATH       writable directory (default: apt-jev-output beside the repository)
+  --run-id NAME       [A-Za-z0-9_-], up to 60 characters (default: default)
+  --gpu INDEX         host GPU index used by run (default: 0)
+  --workers 1..8      parallel input workers (default: 4)
+  --resume            continue same input and release, including after prepare
+  --txt               additionally deliver text per batch
+Set APT_JEV_MODEL to the local APT-Jev model directory (default: ../model beside the repository).
+The local image must match the ID in docker/inventory.json. No network access is required.
+EOF
+}
+action=${1:---help}
+[[ $# == 0 ]] || shift
+case "$action" in
+  preflight|selftest|validate|prepare|run|status|verify|pause) ;;
+  help|-h|--help) usage;exit 0 ;;
+  *) usage >&2;exit 2 ;;
+esac
+input="$app/examples";out="$app/../apt-jev-output";id=default;gpu=0;workers=4;txt=0;resume=0
+while (( $# )); do
+  case "$1" in
+    --input) input=${2:?}; shift 2;;
+    --output) out=${2:?}; shift 2;;
+    --run-id) id=${2:?}; shift 2;;
+    --gpu) gpu=${2:?}; shift 2;;
+    --workers) workers=${2:?}; shift 2;;
+    --resume) resume=1;shift;;
+    --txt) txt=1;shift;;
+    *) usage >&2;exit 2;;
+  esac
+done
+[[ "$id" =~ ^[a-zA-Z0-9_-]{1,60}$ && "$gpu" =~ ^[0-9]+$ && "$workers" =~ ^[1-8]$ ]] || { usage >&2; exit 2; }
+if [[ "$action" == pause ]]; then
+  [[ -d "$out/work/$id" && ! -e "$out/work/$id/complete.json" ]] || { echo 'No resumable run' >&2;exit 1; }
+  touch -- "$out/work/$id/pause"
+  echo 'Pause requested. Wait for the running container to finish before resuming.';exit
+fi
+[[ -d "$model" ]] || { echo 'Set APT_JEV_MODEL to a local APT-Jev model directory.' >&2;exit 2; }
+[[ ! -L "$input" ]] || { echo 'Symlink input rejected' >&2;exit 2; }
+[[ -d "$input" || -f "$input" ]] || { echo 'Input must be an existing JSONL file or directory.' >&2;exit 2; }
+model=$(realpath -- "$model")
+input=$(realpath -- "$input")
+out=$(python3 -IB -c 'import pathlib, sys; print(pathlib.Path(sys.argv[1]).resolve())' "$out")
+for path in "$out" "$app" "$model" "$input"; do
+  [[ "$path" != / && "$path" != *,* ]] || { echo 'Mount paths must not be / or contain commas.' >&2;exit 2; }
+done
+case "$out/" in "$input/"*|"$model/"*|"$app/"*) echo 'Output must be outside input, model and code' >&2;exit 2;; esac
+for path in "$input" "$model" "$app"; do
+  case "$path/" in "$out/"*) echo 'Output must not contain input, model or code.' >&2;exit 2;; esac
+done
+source_path=/input
+[[ -d "$input" ]] || source_path="/input/$(basename -- "$input")"
+# Pin the immutable ID so a local tag change cannot select another runtime.
+command -v docker >/dev/null || { echo 'Docker is required to run the local image.' >&2;exit 1; }
+if ! installed_id=$(docker image inspect --format '{{.Id}}' "$image_id") || [[ "$installed_id" != "$image_id" ]]; then
+  echo "Check Docker access and load $image matching docker/inventory.json with docker load." >&2
+  exit 1
+fi
+mkdir -p -- "$out"
+options=(--pull never --rm --init --network none --read-only --cap-drop ALL
+  --security-opt no-new-privileges --user "$(id -u):$(id -g)" --shm-size 1g
+  --tmpfs /tmp:rw,exec,nosuid,nodev,mode=1777 --env SHADOW_HOME=/data
+  --env APT_JEV_CONTAINER=1 --env APT_JEV_INPUT="$source_path"
+  --env JEV_ENGINE_MODEL=/models/apt-jev
+  --mount "type=bind,src=$app,dst=/opt/apt-jev,readonly"
+  --mount "type=bind,src=$model,dst=/models/apt-jev,readonly"
+  --mount "type=bind,src=$input,dst=$source_path,readonly"
+  --mount "type=bind,src=$out,dst=/data")
+if [[ "$action" == run ]]; then
+  uid=$(nvidia-smi --id="$gpu" --query-gpu=uuid --format=csv,noheader)
+  [[ "$uid" =~ ^GPU-[0-9a-fA-F-]+$ ]] || exit 1
+  options+=(--gpus "device=$uid")
+fi
+if [[ "$resume" == 1 && ( "$action" == run || "$action" == prepare ) ]]; then
+  rm -f -- "$out/work/$id/pause"
+fi
+if [[ "$action" == selftest ]]; then
+  exec docker run "${options[@]}" "$image_id" python3 -Bs -m unittest discover -s tests -v
+fi
+args=("$action" --device 0 --run-id "$id" --workers "$workers")
+if [[ "$resume" == 1 ]]; then args+=(--resume);fi
+if [[ "$txt" == 1 ]]; then args+=(--txt);fi
+exec docker run "${options[@]}" "$image_id" python3 -Bs -m apt_jev.app "${args[@]}"

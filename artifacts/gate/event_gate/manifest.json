@@ -1,0 +1,56 @@
+{
+  "deps": {
+    "joblib": "1.5.3",
+    "lightgbm": "4.7.0",
+    "numpy": "2.2.6",
+    "orjson": "3.13.0",
+    "scikit-learn": "1.7.2",
+    "scipy": "1.15.3",
+    "threadpoolctl": "3.6.0"
+  },
+  "files": {
+    "__init__.py": "b8e5ad3dc539ee55ae2d1d7057387fc37bff9e6ce7fc3814366955607711db6b",
+    "audit_route.py": "2fd65484ff7faf1b40c91d09efb7da8820590559a8e6bc1bde627713782b6767",
+    "behavior.py": "e7c09ef0032515e3bb4865f302e623fcf043b5e678e2af4ebdb705d5ed8265ee",
+    "gate.py": "35f768133f9817296beac9cd64c67c1b8dc393dc52f5fbfa41f362a2a1499224",
+    "gate_bank.py": "4207e7d3fe608ee4cf4866378fbdc9293965988f935ede693c2da4844e75315e",
+    "gate_checkpoint.py": "245107e2b86522b1276a68d2973c21c2af2070503b010798a3fdd8d05a9b37cb",
+    "gate_raw.py": "46f8484b168f114902222da1f8b5e6dc3efed8fcb8bdc56fd9ea247909654b92",
+    "gate_stream.py": "50c5f6853a33e5968c819d7a4bba9e23e9ea190dc490627255056595519611be",
+    "inference/temporal/J.json": "992d21ecff583e60c45f1567bd5b9753c105c1e123abdb88b840359330f2d2f0",
+    "inference/temporal/J.txt": "8dfc2a056a39c0d565bb57ca02bd457ff9fe4d3c43a7657bdf8af3555744ebda",
+    "inference/text/model.pkl": "a404365be0f4825d51620fd90d6ecd4316f910fcdb397c7d934b8ca945ec3c73",
+    "normalizer.py": "b9812ecd3632981ed63f07313a6690b4ce6441552298ca69acb03e797b160b41",
+    "parse_event.py": "3f86c6f855a591b590d880f154e6a1a94d79b9492e2ec0de186dcb295f15adb1",
+    "refine.py": "1badc83b73633cf291f4cd4d6b838a75b1ac60653e2cee871944846b24526766",
+    "sources.py": "dd417e3bba6995c6b6f540854afaa6553723b541d84859323bee6eb31e350fec",
+    "support_v1.json": "fa0459edef07cae19e5c49fa7425717f5ad99a360986c6040e78a1f1fc654e81",
+    "support_v1.npz": "9df5a790739114d0c1dd475c49058b1a8c7f28039ea150b0580a5bcf1b5f27db",
+    "syslog_route.py": "89ba144d4b4457decf0f97d52574043450046f9c5dbfeb719e5a334056c87391",
+    "text_risk.py": "1353978ca82207bc3819d9720787607feb7d77342c2b0ba6511dec9b6ccd300a",
+    "time_features.py": "9baea4ced1957cf34e95f8821621a7f413752a070124174b8edde269cde46fc8"
+  },
+  "gate": {
+    "audit": {
+      "idle_reset_ms": 600000,
+      "keep_first": 8
+    },
+    "ecar_fresh_ms": 300000,
+    "hash_seed": 42,
+    "name": "event_gate",
+    "seed_j_min": 0.05,
+    "seed_window_ms": 30000,
+    "steady_min_age_ms": 60000,
+    "steady_min_prior_count": 8,
+    "syslog": {
+      "idle_reset_ms": 3600000,
+      "keep_first": 4
+    },
+    "text_keep_min": 0.5,
+    "threshold_j": {
+      "cold": 0.0025463965505939947,
+      "steady": 0.0036218572034032314
+    }
+  },
+  "python": "3.10.12"
+}

@@ -1,0 +1,12 @@
+{
+  "version":"1.0.0",
+  "model":"APT-Jev",
+  "gate":"event_gate",
+  "harness":"APT-Jev Harness",
+  "threshold":0.022608,
+  "budget":8192,
+  "precision":"bfloat16",
+  "inference":"flide-0.2.2",
+  "schema":"apt.evidence.v1",
+  "weights_sha256":"639e22d84f9d47fc3a13a8eda1d9085ef3f612d9cd04a38ba78e1134fdf460b1"
+}

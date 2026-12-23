@@ -1,0 +1,24 @@
+{
+  "params": {
+    "enable_execve": true,
+    "enable_weak": true,
+    "enable_demote": true,
+    "enable_host": true,
+    "enable_network": true,
+    "enable_agreement": true,
+    "execve_min": 0.001,
+    "low": 0.001,
+    "mid": 0.01,
+    "cold_host": 4,
+    "cold_net": 64,
+    "text_host": 0.8,
+    "text_net": 0.05,
+    "repeated": 512
+  },
+  "rules": {
+    "guard": {
+      "lr": 1.5184664740518124e-05,
+      "tree": 4.600629520241189e-05
+    }
+  }
+}

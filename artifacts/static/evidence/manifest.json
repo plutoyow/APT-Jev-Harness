@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "files": {
+    "name.npz": "89316fe86ec9c5c351b64436edbb50d6be24d361d3a93606324f1858c30e1231",
+    "answer.npz": "9a0a76779390618ad7cae6d686da084c757445bdf0329a8c6eba2fa92433ca9c",
+    "tree.txt": "2c23bb07d6da6690b70000daefe69d359985c36772906ac428c23bb88b723c6f",
+    "srv_reference.npz": "9e5b54042c67574fd161f9bad0d8ef8458d41a56833344c538d9f3e6e203314c"
+  },
+  "cutoff": 7.260107541439878e-05,
+  "conditional": 0.000494996119374298,
+  "key_counts": {
+    "name": 7088,
+    "answer": 8843,
+    "srv_reference": 15
+  }
+}

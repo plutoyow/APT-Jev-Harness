@@ -1,0 +1,1871 @@
+{
+  "image": "apt-jev-runtime:1.0.0",
+  "id": "sha256:947a2c16f007faa756b4b6dda0171674b715ff75e572c9f32ac73a29d28bb4b7",
+  "size_bytes": 5580709053,
+  "architecture": "amd64",
+  "os": "linux",
+  "base_id": "sha256:86f1a8d7b38e7a014c249cf2ca573c8ff7ce3cca128c5c06dcee758813726f90",
+  "included_python_distributions": [
+    {
+      "name": "accelerate",
+      "version": "1.16.0",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/accelerate-1.16.0.dist-info/METADATA",
+        "sha256": "101afd7390757aeb7dbd8fdf487dbf5da755fe2ab7ce41dc9f245b55d42a8d82"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/accelerate-1.16.0.dist-info/licenses/LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        }
+      ],
+      "license_field": "Apache"
+    },
+    {
+      "name": "annotated-doc",
+      "version": "0.0.7",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/annotated_doc-0.0.7.dist-info/METADATA",
+        "sha256": "7b36072110a2525e9689d3acf2d2e88876cfe231a44512ceb584ca06267c0276"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/annotated_doc-0.0.7.dist-info/licenses/LICENSE",
+          "sha256": "fff170779a6acbf65abdb405c087f1cee1786691e4a96a4034517e4a504a0cdf"
+        }
+      ],
+      "spdx": "MIT"
+    },
+    {
+      "name": "annotated-types",
+      "version": "0.8.0",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/annotated_types-0.8.0.dist-info/METADATA",
+        "sha256": "614985b278f601b8ef863f82783b991cc3ada4b89f592eb71c7c48c5f2ef2298"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/annotated_types-0.8.0.dist-info/licenses/LICENSE",
+          "sha256": "fe1049884b1a0d9342901e88e07f32925d24b3121d9972b6a6805fb9824b095d"
+        }
+      ],
+      "spdx": "MIT"
+    },
+    {
+      "name": "anyio",
+      "version": "4.16.0",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/anyio-4.16.0.dist-info/METADATA",
+        "sha256": "b184ac9cd097e2bb7f90d42799346cc91c276095d000d95d7f7ddd407d0c887e"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/anyio-4.16.0.dist-info/licenses/LICENSE",
+          "sha256": "5361ac9dc58f2ef5fd2e9b09c68297c17f04950909bbc8023bdb82eacf22c2b0"
+        }
+      ],
+      "spdx": "MIT"
+    },
+    {
+      "name": "click",
+      "version": "8.5.1",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/click-8.5.1.dist-info/METADATA",
+        "sha256": "63d23e734a4c63191d956c85a399291729141377c9af847dcd2b4b450e0b81cc"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/click-8.5.1.dist-info/licenses/LICENSE.txt",
+          "sha256": "9a8ad106a394e853bfe21f42f4e72d592819a22805d991b5f3275029292b658d"
+        }
+      ],
+      "spdx": "BSD-3-Clause"
+    },
+    {
+      "name": "cuda-bindings",
+      "version": "13.5.0",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/cuda_bindings-13.5.0.dist-info/METADATA",
+        "sha256": "b405723c0b27ad4591a768043e63def9e5de102775b482113e3f3ae90d5858d2"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/cuda_bindings-13.5.0.dist-info/licenses/LICENSE",
+          "sha256": "dc94465a4d540f776490e4b7a73d717d09fffbb1d5a7a6eaab47a0ca6f6624ab"
+        }
+      ],
+      "spdx": "Apache-2.0"
+    },
+    {
+      "name": "cuda-pathfinder",
+      "version": "1.9.1",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/cuda_pathfinder-1.9.1.dist-info/METADATA",
+        "sha256": "4f33c04adb841415fff37b1bcf4515ff481d8d01224a3d95ecfd2cfaece98dce"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/cuda_pathfinder-1.9.1.dist-info/licenses/LICENSE",
+          "sha256": "dc94465a4d540f776490e4b7a73d717d09fffbb1d5a7a6eaab47a0ca6f6624ab"
+        }
+      ],
+      "spdx": "Apache-2.0"
+    },
+    {
+      "name": "cuda-toolkit",
+      "version": "13.0.2",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/cuda_toolkit-13.0.2.dist-info/METADATA",
+        "sha256": "711ac5eb7ce4c56f087d843816fc463c1dcd08443f8cc1e63aa916d3dc84abbf"
+      },
+      "notices": []
+    },
+    {
+      "name": "fastapi",
+      "version": "0.165.0",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/fastapi-0.165.0.dist-info/METADATA",
+        "sha256": "db3959068d80abd178a31cc99ce9398d38abad7960d95458b7dde2c82b37cb9d"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/fastapi-0.165.0.dist-info/licenses/LICENSE",
+          "sha256": "4ec89ffc81485b97fec584b2d4a961032eeffe834453894fd9c1274906cc744e"
+        }
+      ],
+      "spdx": "MIT"
+    },
+    {
+      "name": "filelock",
+      "version": "4.3.2",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/filelock-4.3.2.dist-info/METADATA",
+        "sha256": "64c1959acbca5fe7e975e4c64b2ff0d91a10b752fed23b30fb1a219e3a6a5e4e"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/filelock-4.3.2.dist-info/licenses/LICENSE",
+          "sha256": "608c89d5060ae9921adccf3236695bc654a9946e12323ef6c021dfa04e294d48"
+        }
+      ],
+      "spdx": "MIT"
+    },
+    {
+      "name": "flide",
+      "version": "0.2.2",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/flide-0.2.2.dist-info/METADATA",
+        "sha256": "fc73d45beb3646c688efec5d1ad32e40ba76d612fd51e31ab9a0405df413e3a4"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/flide-0.2.2.dist-info/licenses/LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/flide-0.2.2.dist-info/licenses/THIRD_PARTY_NOTICES",
+          "sha256": "1ced71fc82fd3545e4989e0c2a2f0e220fb5132e0224839bb02b54c430ef5684"
+        }
+      ],
+      "spdx": "Apache-2.0"
+    },
+    {
+      "name": "fsspec",
+      "version": "2026.9.0",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/fsspec-2026.9.0.dist-info/METADATA",
+        "sha256": "68f5a262767510638e9b1933b1493f2baadc9616fe1e696f62aedd59c8c0a37c"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/fsspec-2026.9.0.dist-info/licenses/LICENSE",
+          "sha256": "2dc35496ce53a7307915c008a844aad53e772b49b34cdd00445067691407ec94"
+        }
+      ],
+      "spdx": "BSD-3-Clause"
+    },
+    {
+      "name": "h11",
+      "version": "0.16.0",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/h11-0.16.0.dist-info/METADATA",
+        "sha256": "28f326098ac09fcba79b8f180f96087c841fe2456215cb7b872a9c7d5cd19d64"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/h11-0.16.0.dist-info/licenses/LICENSE.txt",
+          "sha256": "37db5bb85926db28a427a25867f10b1232003aea1be69ccb851138adb8e6f361"
+        }
+      ],
+      "license_field": "MIT"
+    },
+    {
+      "name": "hf-xet",
+      "version": "1.8.0",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/hf_xet-1.8.0.dist-info/METADATA",
+        "sha256": "04d03dbf3d08734ec5a7cc8cfd7d93c05dda453a9ed0b20d83683ecdd64942e7"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/hf_xet-1.8.0.dist-info/licenses/LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        }
+      ],
+      "spdx": "Apache-2.0"
+    },
+    {
+      "name": "httpcore2",
+      "version": "2.17.0",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/httpcore2-2.17.0.dist-info/METADATA",
+        "sha256": "6058e31daeba5b893bc1d0a697e870719850e85acf70481bb5f89c5b1b5b239b"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/httpcore2-2.17.0.dist-info/licenses/LICENSE.md",
+          "sha256": "c4df125c807b0613501e943a5c92496dd11d2c16604ce396097a8dde396304d9"
+        }
+      ],
+      "spdx": "BSD-3-Clause"
+    },
+    {
+      "name": "httpx2",
+      "version": "2.17.0",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/httpx2-2.17.0.dist-info/METADATA",
+        "sha256": "bbb982919f3f2d3d91a09751f2492c20fa9accbcb2e9a231d7ca2928615804ab"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/httpx2-2.17.0.dist-info/licenses/LICENSE.md",
+          "sha256": "7e7d6dbaf7fe160d39fd6e84fd02c33cab96bcbea34d36998d545bceb4a19c30"
+        }
+      ],
+      "spdx": "BSD-3-Clause"
+    },
+    {
+      "name": "huggingface_hub",
+      "version": "2.5.0",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/huggingface_hub-2.5.0.dist-info/METADATA",
+        "sha256": "e0266a91f9e432aa9169ab1c2f0b5078f8c14330456ca53ebf557d075185ca91"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/huggingface_hub-2.5.0.dist-info/licenses/LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        }
+      ],
+      "license_field": "Apache-2.0"
+    },
+    {
+      "name": "idna",
+      "version": "3.20",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/idna-3.20.dist-info/METADATA",
+        "sha256": "dbd8c14c1e4ca1e0c9824a6dbc7cbbf78884f38eb52d91148cd3025f671e4b85"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/idna-3.20.dist-info/licenses/LICENSE.md",
+          "sha256": "1a9a4f0e3d479a27240ddd59a9137a66ab4a0f9dfdc8ca6188cc0bfd85187f04"
+        }
+      ],
+      "spdx": "BSD-3-Clause"
+    },
+    {
+      "name": "Jinja2",
+      "version": "3.1.6",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/jinja2-3.1.6.dist-info/METADATA",
+        "sha256": "68c5548fb67c4132a13898d9b31ec50c6bea2abdd915d921f214355c3a6499c8"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/jinja2-3.1.6.dist-info/licenses/LICENSE.txt",
+          "sha256": "3b49dcee4105eb37bac10faf1be260408fe85d252b8e9df2e0979fc1e094437b"
+        }
+      ]
+    },
+    {
+      "name": "kernels",
+      "version": "0.19.1",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/kernels-0.19.1.dist-info/METADATA",
+        "sha256": "d646b313d45e5eeb09b1d45bbc6223541ed08065586682c84511cb3a084526d2"
+      },
+      "notices": [],
+      "license_field": "Apache-2.0"
+    },
+    {
+      "name": "markdown-it-py",
+      "version": "4.3.0",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/markdown_it_py-4.3.0.dist-info/METADATA",
+        "sha256": "d681c81bdf30501ff38f4ada3902d04c447c0949058eea47011308e301e9ef3e"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/markdown_it_py-4.3.0.dist-info/licenses/LICENSE",
+          "sha256": "4a2260d6e2cd0f5a151a1e86dbfe7d3ed552b1e2beabf9941c1ba5c49cbce484"
+        },
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/markdown_it_py-4.3.0.dist-info/licenses/LICENSE.markdown-it",
+          "sha256": "792c48c5a849a15fdf9e37e8bcf9e6d1dd13b32b46c642a748a0a46a9919d473"
+        }
+      ]
+    },
+    {
+      "name": "MarkupSafe",
+      "version": "3.0.4",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/markupsafe-3.0.4.dist-info/METADATA",
+        "sha256": "66767d76388ece15d49d50dafb655891ef5d868715e7128e7f7d737a70b353c4"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/markupsafe-3.0.4.dist-info/licenses/LICENSE.txt",
+          "sha256": "489a8e1108509ed98a37bb983e11e0f7e1d31f0bd8f99a79c8448e7ff37d07ea"
+        }
+      ],
+      "spdx": "BSD-3-Clause"
+    },
+    {
+      "name": "mdurl",
+      "version": "0.1.2",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/mdurl-0.1.2.dist-info/METADATA",
+        "sha256": "b53b29d48f499367053fda3c81e7ce27d2558380ebbf83e66023b02eb7ddd25d"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/mdurl-0.1.2.dist-info/LICENSE",
+          "sha256": "7c605df6e28667a9603118e98274f64a49ce3eed0d26fccce9534a345e0ef955"
+        }
+      ]
+    },
+    {
+      "name": "mpmath",
+      "version": "1.3.0",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/mpmath-1.3.0.dist-info/METADATA",
+        "sha256": "44b66ea444b9c0d19ae94815d356bf047ae6b680c19268b5c265687cd6a81406"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/mpmath-1.3.0.dist-info/LICENSE",
+          "sha256": "c26cae81da4508e5e249985777a33821f183223ebb74d7f8cfbf90fe7eef2fb7"
+        }
+      ],
+      "license_field": "BSD"
+    },
+    {
+      "name": "networkx",
+      "version": "3.6.1",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/networkx-3.6.1.dist-info/METADATA",
+        "sha256": "aca5d94a97d1f70f301d033addb635f6e66be8973a00aba4127637eed2ef316a"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/networkx-3.6.1.dist-info/licenses/LICENSE.txt",
+          "sha256": "3cf7c3a179d817b23b8b8568211769fefdf93797d207d984b8b2fa24d0220b33"
+        }
+      ],
+      "spdx": "BSD-3-Clause"
+    },
+    {
+      "name": "numpy",
+      "version": "2.4.6",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/numpy-2.4.6.dist-info/METADATA",
+        "sha256": "b082c52ccbe3b880bae177c35171b52ed6c947f3ad71e3762f2723f60a411de0"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/numpy-2.4.6.dist-info/licenses/LICENSE.txt",
+          "sha256": "4860083caa0de2ac3292ca98bd074bd8f45d8b32624e37b1e70a240bff61e488"
+        },
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/numpy-2.4.6.dist-info/licenses/numpy/_core/include/numpy/libdivide/LICENSE.txt",
+          "sha256": "fbc539f47d0cf83bc61378080fb873d5c14630126cacbfe754035c3926daa5ec"
+        },
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/numpy-2.4.6.dist-info/licenses/numpy/_core/src/common/pythoncapi-compat/COPYING",
+          "sha256": "3f2c1ffa76383a55ae0aac01c9737cd70050dff63e1f026694fbe9d662573c98"
+        },
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/numpy-2.4.6.dist-info/licenses/numpy/_core/src/highway/LICENSE",
+          "sha256": "e340270d4f64384569a91d546acb5b094d69ce47f0c015db77abb74dc6f815af"
+        },
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/numpy-2.4.6.dist-info/licenses/numpy/_core/src/multiarray/dragon4_LICENSE.txt",
+          "sha256": "f7b14309e5f54e5022b26448eefd419988ada2aec01d3c1162d84a0ea8f21f2c"
+        },
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/numpy-2.4.6.dist-info/licenses/numpy/_core/src/npysort/x86-simd-sort/LICENSE.md",
+          "sha256": "211e7d737d6179a08f791ebb0a99897ce7cd2457410c542876d125576edfe910"
+        },
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/numpy-2.4.6.dist-info/licenses/numpy/_core/src/umath/svml/LICENSE",
+          "sha256": "c17011467b4fe6e20fbfbeda4df09e58c2bca5480a063e55735a4000a379aad9"
+        },
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/numpy-2.4.6.dist-info/licenses/numpy/fft/pocketfft/LICENSE.md",
+          "sha256": "a85ca13fdf90160b64a0698215868c13b74d835ad0a4e2ba44713b8c5058a056"
+        },
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/numpy-2.4.6.dist-info/licenses/numpy/linalg/lapack_lite/LICENSE.txt",
+          "sha256": "a14cc25e10d40a3aa705b7de2fb764a6535d8ee9b2db4e1724900585457dfd55"
+        },
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/numpy-2.4.6.dist-info/licenses/numpy/ma/LICENSE",
+          "sha256": "05f3b88351988ecfad10abe92c0c50e5875c6452d5009a0084cc291551ffcca6"
+        },
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/numpy-2.4.6.dist-info/licenses/numpy/random/LICENSE.md",
+          "sha256": "103166b62b80443afb9eb3488e052ea06be0cff566b908f199e561fde49af19f"
+        },
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/numpy-2.4.6.dist-info/licenses/numpy/random/src/distributions/LICENSE.md",
+          "sha256": "469778be8f33d54e1bcaab28c281cc472916d2d273f835e55bc487d30503face"
+        },
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/numpy-2.4.6.dist-info/licenses/numpy/random/src/mt19937/LICENSE.md",
+          "sha256": "0e111337b25494a773106695f0e799f642b8567aaacca4f116a74a8177179156"
+        },
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/numpy-2.4.6.dist-info/licenses/numpy/random/src/pcg64/LICENSE.md",
+          "sha256": "e7d4f4fb20358f314210a892ae17351e04993813646f697ec387385ca2a36918"
+        },
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/numpy-2.4.6.dist-info/licenses/numpy/random/src/philox/LICENSE.md",
+          "sha256": "6f5828a57223d4cc7f8ea505a2623e7b978b242752c1515e355f46ba2cec1800"
+        },
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/numpy-2.4.6.dist-info/licenses/numpy/random/src/sfc64/LICENSE.md",
+          "sha256": "9d4098846018319cd68e228ee6220361787f73bccbf00237a85e4fc9621b998f"
+        },
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/numpy-2.4.6.dist-info/licenses/numpy/random/src/splitmix64/LICENSE.md",
+          "sha256": "268b0ca06759d31ea3ca68dd35f20e877916e927b1c2a835e4592a3c4354b1f9"
+        }
+      ],
+      "spdx": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0"
+    },
+    {
+      "name": "nvidia-cublas",
+      "version": "13.1.1.3",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/nvidia_cublas-13.1.1.3.dist-info/METADATA",
+        "sha256": "775b12e0b38858a03e93019f6a18104b10fce80f64f969fe9bb7ed6153ab2804"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/nvidia_cublas-13.1.1.3.dist-info/licenses/License.txt",
+          "sha256": "ad6f5853fba0ca0d159d0f58d49ae49830c2f8c93f7a92648b9ce90adb4c6ccd"
+        }
+      ],
+      "spdx": "LicenseRef-NVIDIA-Proprietary"
+    },
+    {
+      "name": "nvidia-cuda-cupti",
+      "version": "13.0.85",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/nvidia_cuda_cupti-13.0.85.dist-info/METADATA",
+        "sha256": "ae42b56aa16feaa9994af204b6c82ac546fed7d67cf584cc10d1f2b7119b5eac"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/nvidia_cuda_cupti-13.0.85.dist-info/licenses/License.txt",
+          "sha256": "ad6f5853fba0ca0d159d0f58d49ae49830c2f8c93f7a92648b9ce90adb4c6ccd"
+        }
+      ],
+      "license_field": "LicenseRef-NVIDIA-Proprietary"
+    },
+    {
+      "name": "nvidia-cuda-nvrtc",
+      "version": "13.0.88",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/nvidia_cuda_nvrtc-13.0.88.dist-info/METADATA",
+        "sha256": "27505676fa8577b448021d935306228d06c6236b2bf5247c148425e5130ad4c8"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/nvidia_cuda_nvrtc-13.0.88.dist-info/licenses/License.txt",
+          "sha256": "ad6f5853fba0ca0d159d0f58d49ae49830c2f8c93f7a92648b9ce90adb4c6ccd"
+        }
+      ],
+      "license_field": "LicenseRef-NVIDIA-Proprietary"
+    },
+    {
+      "name": "nvidia-cuda-runtime",
+      "version": "13.0.96",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/nvidia_cuda_runtime-13.0.96.dist-info/METADATA",
+        "sha256": "30699e3ca76f6f41f5252e7a0fce2c2d303c465b86c1b022e03a2799bd15098b"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/nvidia_cuda_runtime-13.0.96.dist-info/licenses/License.txt",
+          "sha256": "ad6f5853fba0ca0d159d0f58d49ae49830c2f8c93f7a92648b9ce90adb4c6ccd"
+        }
+      ],
+      "spdx": "LicenseRef-NVIDIA-Proprietary"
+    },
+    {
+      "name": "nvidia-cudnn-cu13",
+      "version": "9.20.0.48",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/nvidia_cudnn_cu13-9.20.0.48.dist-info/METADATA",
+        "sha256": "905598a1f0fa9ec98b73133b7340bb60fb3666262eaaaf87f8fb8e3461261d38"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/nvidia_cudnn_cu13-9.20.0.48.dist-info/licenses/License.txt",
+          "sha256": "49cf79bdb35734b52fe6203013b3bd759f81e998cd32aa2c65c51db9a88c61d2"
+        }
+      ],
+      "spdx": "LicenseRef-NVIDIA-Proprietary"
+    },
+    {
+      "name": "nvidia-cufft",
+      "version": "12.0.0.61",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/nvidia_cufft-12.0.0.61.dist-info/METADATA",
+        "sha256": "f519e642db9f4983f5e24d131a52972210b3222800a07e099d40926d18d183d8"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/nvidia_cufft-12.0.0.61.dist-info/licenses/License.txt",
+          "sha256": "ad6f5853fba0ca0d159d0f58d49ae49830c2f8c93f7a92648b9ce90adb4c6ccd"
+        }
+      ],
+      "license_field": "LicenseRef-NVIDIA-Proprietary"
+    },
+    {
+      "name": "nvidia-cufile",
+      "version": "1.15.1.6",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/nvidia_cufile-1.15.1.6.dist-info/METADATA",
+        "sha256": "35ef649dd5370d74512351b45aa9ddc81715ae8c806326c2c5ec61d80dc97aca"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/nvidia_cufile-1.15.1.6.dist-info/licenses/License.txt",
+          "sha256": "ad6f5853fba0ca0d159d0f58d49ae49830c2f8c93f7a92648b9ce90adb4c6ccd"
+        }
+      ],
+      "license_field": "LicenseRef-NVIDIA-Proprietary"
+    },
+    {
+      "name": "nvidia-curand",
+      "version": "10.4.0.35",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/nvidia_curand-10.4.0.35.dist-info/METADATA",
+        "sha256": "0a7d6e8b87aa972f3f2bc454f12fee898e8ef5d1a09d92b418acd38e8582076d"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/nvidia_curand-10.4.0.35.dist-info/licenses/License.txt",
+          "sha256": "ad6f5853fba0ca0d159d0f58d49ae49830c2f8c93f7a92648b9ce90adb4c6ccd"
+        }
+      ],
+      "license_field": "LicenseRef-NVIDIA-Proprietary"
+    },
+    {
+      "name": "nvidia-cusolver",
+      "version": "12.0.4.66",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/nvidia_cusolver-12.0.4.66.dist-info/METADATA",
+        "sha256": "88d296b4407f82253bf358667db12776dcb521170c7ff5b8eff38eb272ff729f"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/nvidia_cusolver-12.0.4.66.dist-info/licenses/License.txt",
+          "sha256": "ad6f5853fba0ca0d159d0f58d49ae49830c2f8c93f7a92648b9ce90adb4c6ccd"
+        }
+      ],
+      "license_field": "LicenseRef-NVIDIA-Proprietary"
+    },
+    {
+      "name": "nvidia-cusparse",
+      "version": "12.6.3.3",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/nvidia_cusparse-12.6.3.3.dist-info/METADATA",
+        "sha256": "d7b8582e9cf38072a8bb9960822e89f41a64bc7f68995eec783304c828e9734e"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/nvidia_cusparse-12.6.3.3.dist-info/licenses/License.txt",
+          "sha256": "ad6f5853fba0ca0d159d0f58d49ae49830c2f8c93f7a92648b9ce90adb4c6ccd"
+        }
+      ],
+      "license_field": "LicenseRef-NVIDIA-Proprietary"
+    },
+    {
+      "name": "nvidia-cusparselt-cu13",
+      "version": "0.8.1",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/nvidia_cusparselt_cu13-0.8.1.dist-info/METADATA",
+        "sha256": "353669bafb80cbf22f1324121ac05049d36a6b0fb44b1fed3fab00b513231171"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/nvidia/cusparselt/LICENSE.txt",
+          "sha256": "e8d158885a681b95ec7a6fc06dd8d4a52989f374cb1380c8a4c8fb27fd3d5d5e"
+        }
+      ],
+      "license_field": "NVIDIA Proprietary Software"
+    },
+    {
+      "name": "nvidia-nccl-cu13",
+      "version": "2.29.7",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/nvidia_nccl_cu13-2.29.7.dist-info/METADATA",
+        "sha256": "1a0f592f961f6e5b260131f57c59f23c05bec4e78279ab64a585e483894aacb4"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/nvidia_nccl_cu13-2.29.7.dist-info/licenses/License.txt",
+          "sha256": "0f0174a6b4e0b33ac26375bf729533075b32f4c51a5b6802a3d742d7dcdc9a76"
+        }
+      ],
+      "spdx": "LicenseRef-NVIDIA-Proprietary"
+    },
+    {
+      "name": "nvidia-nvjitlink",
+      "version": "13.0.88",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/nvidia_nvjitlink-13.0.88.dist-info/METADATA",
+        "sha256": "357d3afcf99126edd846988256b9b1a2b52b8693004cb9f117fa688890932d54"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/nvidia_nvjitlink-13.0.88.dist-info/licenses/License.txt",
+          "sha256": "ad6f5853fba0ca0d159d0f58d49ae49830c2f8c93f7a92648b9ce90adb4c6ccd"
+        }
+      ],
+      "license_field": "LicenseRef-NVIDIA-Proprietary"
+    },
+    {
+      "name": "nvidia-nvshmem-cu13",
+      "version": "3.4.5",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/nvidia_nvshmem_cu13-3.4.5.dist-info/METADATA",
+        "sha256": "825ae32b105cfd50f7b375b9132e551f24dc32896c67c425349f6565d3b3fe46"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/nvidia_nvshmem_cu13-3.4.5.dist-info/licenses/License.txt",
+          "sha256": "ad6f5853fba0ca0d159d0f58d49ae49830c2f8c93f7a92648b9ce90adb4c6ccd"
+        }
+      ],
+      "spdx": "LicenseRef-NVIDIA-Proprietary"
+    },
+    {
+      "name": "nvidia-nvtx",
+      "version": "13.0.85",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/nvidia_nvtx-13.0.85.dist-info/METADATA",
+        "sha256": "4777c4d7b040cdead515e13febe9da861052e4690bdfc2c67664b13aaf605be5"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/nvidia_nvtx-13.0.85.dist-info/licenses/License.txt",
+          "sha256": "9e45e856bedccee9f67254082ca11851d954de2fed7448c4bed19ad9aab99a91"
+        }
+      ],
+      "license_field": "Apache 2.0"
+    },
+    {
+      "name": "opentelemetry-api",
+      "version": "1.45.3",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/opentelemetry_api-1.45.3.dist-info/METADATA",
+        "sha256": "ca58edb03b119069a9057ef5efef518199f2531afd6f18a924a03c77b8dec9c3"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/opentelemetry_api-1.45.3.dist-info/licenses/LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        }
+      ],
+      "spdx": "Apache-2.0"
+    },
+    {
+      "name": "packaging",
+      "version": "26.4",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/packaging-26.4.dist-info/METADATA",
+        "sha256": "f2fe7a3440ed0e67f703ec9cf0275c9f9b27be0eae3844258606caa7b0c56d62"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/packaging-26.4.dist-info/licenses/LICENSE",
+          "sha256": "cad1ef5bd340d73e074ba614d26f7deaca5c7940c3d8c34852e65c4909686c48"
+        },
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/packaging-26.4.dist-info/licenses/LICENSE.APACHE",
+          "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+        },
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/packaging-26.4.dist-info/licenses/LICENSE.BSD",
+          "sha256": "b70e7e9b742f1cc6f948b34c16aa39ffece94196364bc88ff0d2180f0028fac5"
+        }
+      ],
+      "spdx": "Apache-2.0 OR BSD-2-Clause"
+    },
+    {
+      "name": "pillow",
+      "version": "13.0.0",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/pillow-13.0.0.dist-info/METADATA",
+        "sha256": "dba7fdfe24e302f46bae562f55d66cc367c0618abae9894a1ebec93dc8f0e511"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/pillow-13.0.0.dist-info/licenses/LICENSE",
+          "sha256": "dda12a98c1979cf3d94df1cff45d27a4cb3f04a60c76f76902ac54cac03ec0ce"
+        }
+      ],
+      "spdx": "MIT-CMU"
+    },
+    {
+      "name": "psutil",
+      "version": "7.2.2",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/psutil-7.2.2.dist-info/METADATA",
+        "sha256": "525f8ba78523cf7bc3759d62a105e7c57fd679ea702402b9449fb0746aa0217f"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/psutil-7.2.2.dist-info/LICENSE",
+          "sha256": "b89c063b3786e28e0c0a38f1931db61fed35e69dd2a2966fbecffee0f46c8d10"
+        }
+      ],
+      "license_field": "BSD-3-Clause"
+    },
+    {
+      "name": "pydantic",
+      "version": "2.14.4",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/pydantic-2.14.4.dist-info/METADATA",
+        "sha256": "8f5e54d1880bfcdd9a002ae23f584484f73347b8e67b9c0697fd2a450dc2baae"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/pydantic-2.14.4.dist-info/licenses/LICENSE",
+          "sha256": "a9e186f3ca16b5eef84318e7a701721351a00cb7b8ae3a4394b67b49e3529ef3"
+        }
+      ],
+      "spdx": "MIT"
+    },
+    {
+      "name": "pydantic_core",
+      "version": "2.50.5",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/pydantic_core-2.50.5.dist-info/METADATA",
+        "sha256": "e2974df53f117ed0aa9af6b0ca3de6ee75ec50e774cf8a7499c8f80eaca07b75"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/pydantic_core-2.50.5.dist-info/licenses/LICENSE",
+          "sha256": "2afdd30d54b4d62b6f488a6bcc1546e84ec5061f13f4209c03d012348783795a"
+        }
+      ],
+      "spdx": "MIT"
+    },
+    {
+      "name": "Pygments",
+      "version": "2.21.0",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/pygments-2.21.0.dist-info/METADATA",
+        "sha256": "1dde075570136774c706bf0009183a793fe0ee262e4a5590cc6eff8453eedd43"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/pygments-2.21.0.dist-info/licenses/AUTHORS",
+          "sha256": "71a83872ad82f57be692cf827e048e2cd51d45169cfa1ea3f28706d97a872c0f"
+        },
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/pygments-2.21.0.dist-info/licenses/LICENSE",
+          "sha256": "a9d66f1d526df02e29dce73436d34e56e8632f46c275bbdffc70569e882f9f17"
+        }
+      ],
+      "spdx": "BSD-2-Clause"
+    },
+    {
+      "name": "PyYAML",
+      "version": "6.0.4",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/pyyaml-6.0.4.dist-info/METADATA",
+        "sha256": "ad52ca347a4edcd0d4e10b51cd2e6e7107842313fa10c9206a70ce44ed65a760"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/pyyaml-6.0.4.dist-info/licenses/LICENSE",
+          "sha256": "8d3928f9dc4490fd635707cb88eb26bd764102a7282954307d3e5167a577e8a4"
+        }
+      ],
+      "license_field": "MIT"
+    },
+    {
+      "name": "regex",
+      "version": "2026.12.2",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/regex-2026.12.2.dist-info/METADATA",
+        "sha256": "f4eebc2f2077fd13d5b622b2ee6137f7bbda5227ec2de2320befd0bae34d6282"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/regex-2026.12.2.dist-info/licenses/LICENSE.txt",
+          "sha256": "bff55ef4cdcc8c14ce259f8e8ab60e264418440d6335f4dc138273fbd506144d"
+        }
+      ],
+      "spdx": "Apache-2.0 AND CNRI-Python"
+    },
+    {
+      "name": "rich",
+      "version": "15.0.0",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/rich-15.0.0.dist-info/METADATA",
+        "sha256": "fad34fc603fac4481bf81f8dd629492fc302c0ec31909c86644751512afb2e3b"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/rich-15.0.0.dist-info/licenses/LICENSE",
+          "sha256": "deed7c17a4318158190a3ea239cc879a5a50271cebb98ae7025f48fbe58dca15"
+        }
+      ],
+      "license_field": "MIT"
+    },
+    {
+      "name": "safetensors",
+      "version": "0.8.0",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/safetensors-0.8.0.dist-info/METADATA",
+        "sha256": "645be7b8d55e91534f991d144dc9e279581ea8dbea1a8c5b0be14e529d01e345"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/safetensors-0.8.0.dist-info/licenses/LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        }
+      ]
+    },
+    {
+      "name": "setuptools",
+      "version": "65.5.0",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/setuptools-65.5.0.dist-info/METADATA",
+        "sha256": "80c7a3b78ea0dff1f57855ee795e7d33842a0827aa1ef4ee17ec97172a80c892"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/setuptools-65.5.0.dist-info/LICENSE",
+          "sha256": "db3f0246b1f9278f15845b99fec478b8b506eb76487993722f8c6e254285faf8"
+        }
+      ]
+    },
+    {
+      "name": "shellingham",
+      "version": "1.5.4",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/shellingham-1.5.4.dist-info/METADATA",
+        "sha256": "183d80220a37493262795739dd357cc5bb3f49bd390cc9198d5180e5451a07fa"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/shellingham-1.5.4.dist-info/LICENSE",
+          "sha256": "f388fd38cad13112c1dc0f669bbe80e7f84541edbafb72f3030d2ca7642c3c9d"
+        }
+      ],
+      "license_field": "ISC License"
+    },
+    {
+      "name": "starlette",
+      "version": "1.10.0",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/starlette-1.10.0.dist-info/METADATA",
+        "sha256": "82f72dde2c5c3c55d45d9461adce5e30973481f7f3e10b59e497bbc5b8abf598"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/starlette-1.10.0.dist-info/licenses/LICENSE.md",
+          "sha256": "dcb95677a02240243187e964f941847d19b17821cf99e5afae684fab328c19bf"
+        }
+      ],
+      "spdx": "BSD-3-Clause"
+    },
+    {
+      "name": "sympy",
+      "version": "1.14.0",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/sympy-1.14.0.dist-info/METADATA",
+        "sha256": "b756c2fbfd5be05ac5bdb0ebca61f55618f30f633ed92d88a5687429313a7595"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/sympy-1.14.0.dist-info/licenses/AUTHORS",
+          "sha256": "82b1038521b0696c63c90b31ed4a0a2c9c4c16871c648b157b07ca44b6f18f8d"
+        },
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/sympy-1.14.0.dist-info/licenses/LICENSE",
+          "sha256": "07a5e9819f727b4986ad2829c7a29a6320d42575f720eb24d71b7fef573a0286"
+        }
+      ],
+      "license_field": "BSD"
+    },
+    {
+      "name": "tokenizers",
+      "version": "0.23.3",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/tokenizers-0.23.3.dist-info/METADATA",
+        "sha256": "87032ea29ec14be956ce0f15d164a8f436d6f1adbe19b261d6c179d9184f5cba"
+      },
+      "notices": []
+    },
+    {
+      "name": "tomlkit",
+      "version": "0.15.3",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/tomlkit-0.15.3.dist-info/METADATA",
+        "sha256": "e140cb7ec3b37111d8bcf4628b75e6eaa12b6a414f5ecda2c142d29945a35567"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/tomlkit-0.15.3.dist-info/licenses/LICENSE",
+          "sha256": "f2f9b460ba719da6626add264d3782f275a4ff7aab677beda08b330911e23adb"
+        }
+      ],
+      "spdx": "MIT"
+    },
+    {
+      "name": "torch",
+      "version": "2.12.1",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/torch-2.12.1.dist-info/METADATA",
+        "sha256": "a0e493588a0381cc478d848e7f7a334ef7f17e8973c70b657867a5eeadb732df"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/torch-2.12.1.dist-info/licenses/LICENSE",
+          "sha256": "c06b76aade2780917e4da64f5f7a9ecf993b95a2ca40825e8b75b346ef8093a6"
+        },
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/torch-2.12.1.dist-info/licenses/NOTICE",
+          "sha256": "c2cc7bf0caec7652c2b460a8a470bea1677f241e4ab8e431df34cf17f5a9fec0"
+        }
+      ],
+      "license_field": "BSD-3-Clause"
+    },
+    {
+      "name": "torchvision",
+      "version": "0.27.1",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/torchvision-0.27.1.dist-info/METADATA",
+        "sha256": "8d6a486d1e937c9a8b5ea07a479dc4b4d5b534c5e4625e3a941536d76c64f848"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/torchvision-0.27.1.dist-info/LICENSE",
+          "sha256": "6502f676851cfe25f8af75531dfb32375b7325b73c37e7b43741fa422893e71d"
+        }
+      ],
+      "license_field": "BSD"
+    },
+    {
+      "name": "tqdm",
+      "version": "4.70.1",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/tqdm-4.70.1.dist-info/METADATA",
+        "sha256": "a5da70b966afea3a759716041bad7187f2ece02c22348cf9e7c0a512bbf15f57"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/tqdm-4.70.1.dist-info/licenses/LICENCE",
+          "sha256": "fcff87c3a47ce8028a8512aa182d4fcf0ad1c90544ee75cf9b343684cac194de"
+        }
+      ],
+      "license_field": "MPL-2.0 AND MIT"
+    },
+    {
+      "name": "transformers",
+      "version": "5.25.1",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/transformers-5.25.1.dist-info/METADATA",
+        "sha256": "58f8bb420345eab31f9ca2abf7ba6b03e35875d187422991225f31bacdb6112b"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/transformers-5.25.1.dist-info/licenses/LICENSE",
+          "sha256": "77fd4710def9ec3c0f6225800e0235f15a425abd4a8b03559127fcd782612049"
+        }
+      ],
+      "license_field": "Apache 2.0 License"
+    },
+    {
+      "name": "triton",
+      "version": "3.7.1",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/triton-3.7.1.dist-info/METADATA",
+        "sha256": "c0067ae183ac3e221330fc16dd9539a4bc7f2e56a34245cca63335e9da14a8ce"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/triton-3.7.1.dist-info/licenses/LICENSE",
+          "sha256": "92640fb97222fd0a698ff28ce0c3782c172623f8d6c609b557636a80f28fb946"
+        }
+      ]
+    },
+    {
+      "name": "truststore",
+      "version": "0.10.5",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/truststore-0.10.5.dist-info/METADATA",
+        "sha256": "1fd496f290853214e630d96f7163d2dd916f84ebe634b58aa827d6853e8f8610"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/truststore-0.10.5.dist-info/licenses/LICENSE",
+          "sha256": "33be7b7e8fa4fd19b1760e1a8ed8a668bdab852c91b692dd41424bcb725a9fca"
+        }
+      ],
+      "spdx": "MIT"
+    },
+    {
+      "name": "typer",
+      "version": "0.29.3",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/typer-0.29.3.dist-info/METADATA",
+        "sha256": "bb68a603af045fc494ee1855f2ff8bddadcfe5ee950ecc80695400b8adf74201"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/typer-0.29.3.dist-info/licenses/LICENSE",
+          "sha256": "58992cebcf8dfb6e40c4e2112ed12126c243666dca3912a3d78b7ecac4859d49"
+        }
+      ],
+      "spdx": "MIT"
+    },
+    {
+      "name": "typing_extensions",
+      "version": "4.16.0",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/typing_extensions-4.16.0.dist-info/METADATA",
+        "sha256": "b05084ca1d50879865178d9fff9fabeab61bdfb1f361bfbde95421ffc8f9be46"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/typing_extensions-4.16.0.dist-info/licenses/LICENSE",
+          "sha256": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf"
+        }
+      ],
+      "spdx": "PSF-2.0"
+    },
+    {
+      "name": "typing-inspection",
+      "version": "0.4.5",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/typing_inspection-0.4.5.dist-info/METADATA",
+        "sha256": "7306933907768b0098784e56dfd678242f52383ff3e35c10a4c150539393d6ec"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/typing_inspection-0.4.5.dist-info/licenses/LICENSE",
+          "sha256": "804b59b25f2c31bd278f9202a19ae49a3945aa2664387e2d0a128c7cacc61ec3"
+        }
+      ],
+      "spdx": "MIT"
+    },
+    {
+      "name": "uvicorn",
+      "version": "0.55.0",
+      "metadata": {
+        "path": "/opt/flide/lib/python3.11/site-packages/uvicorn-0.55.0.dist-info/METADATA",
+        "sha256": "279504d2833e541c6b986545e254fd32e20b4251a08c470c020b80259143ba14"
+      },
+      "notices": [
+        {
+          "path": "/opt/flide/lib/python3.11/site-packages/uvicorn-0.55.0.dist-info/licenses/LICENSE.md",
+          "sha256": "efe1acf3e62fb99c288b0ec73e5a773b7268ef4320fe757ea994214e4b63c371"
+        }
+      ],
+      "spdx": "BSD-3-Clause"
+    },
+    {
+      "name": "peft",
+      "version": "0.22.0",
+      "metadata": {
+        "path": "/opt/onejev/deps/peft-0.22.0.dist-info/METADATA",
+        "sha256": "91bdb53e3ba97a54065d82afd56914367e1b12ea9550a5ab693ac6ffea3fb2d7"
+      },
+      "notices": [
+        {
+          "path": "/opt/onejev/deps/peft-0.22.0.dist-info/LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        }
+      ],
+      "license_field": "Apache"
+    },
+    {
+      "name": "einops",
+      "version": "0.8.2",
+      "metadata": {
+        "path": "/opt/onejev/kernels/einops-0.8.2.dist-info/METADATA",
+        "sha256": "0bd65db043688a44f4a29608c1cba521c932f7ff76f238bbd869441e15012653"
+      },
+      "notices": [
+        {
+          "path": "/opt/onejev/kernels/einops-0.8.2.dist-info/licenses/LICENSE",
+          "sha256": "30d984364296f51ffaecad4b01ee127e95250c5068918d4b66fc96206723e434"
+        }
+      ],
+      "license_field": "MIT"
+    },
+    {
+      "name": "fla-core",
+      "version": "0.6.1",
+      "metadata": {
+        "path": "/opt/onejev/kernels/fla_core-0.6.1.dist-info/METADATA",
+        "sha256": "9dfbdcb31caa484a3662de0163b9c3d18bb3ca8dfc043535ecf89dd9244bdc28"
+      },
+      "notices": [
+        {
+          "path": "/opt/onejev/kernels/fla_core-0.6.1.dist-info/licenses/LICENSE",
+          "sha256": "41a83c8187efc1e3ccc21909e806a9e52338e69448554d9754706c3d1cd610e7"
+        }
+      ],
+      "spdx": "MIT"
+    },
+    {
+      "name": "flash-linear-attention",
+      "version": "0.6.1",
+      "metadata": {
+        "path": "/opt/onejev/kernels/flash_linear_attention-0.6.1.dist-info/METADATA",
+        "sha256": "d02ba0372afa2a1d2bf1d219ab3ed68840c957fbcb0e06ae514addeeb9bc1214"
+      },
+      "notices": [
+        {
+          "path": "/opt/onejev/kernels/flash_linear_attention-0.6.1.dist-info/licenses/LICENSE",
+          "sha256": "41a83c8187efc1e3ccc21909e806a9e52338e69448554d9754706c3d1cd610e7"
+        }
+      ],
+      "spdx": "MIT"
+    },
+    {
+      "name": "packaging",
+      "version": "26.4",
+      "metadata": {
+        "path": "/opt/onejev/kernels/packaging-26.4.dist-info/METADATA",
+        "sha256": "f2fe7a3440ed0e67f703ec9cf0275c9f9b27be0eae3844258606caa7b0c56d62"
+      },
+      "notices": [
+        {
+          "path": "/opt/onejev/kernels/packaging-26.4.dist-info/licenses/LICENSE",
+          "sha256": "cad1ef5bd340d73e074ba614d26f7deaca5c7940c3d8c34852e65c4909686c48"
+        },
+        {
+          "path": "/opt/onejev/kernels/packaging-26.4.dist-info/licenses/LICENSE.APACHE",
+          "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+        },
+        {
+          "path": "/opt/onejev/kernels/packaging-26.4.dist-info/licenses/LICENSE.BSD",
+          "sha256": "b70e7e9b742f1cc6f948b34c16aa39ffece94196364bc88ff0d2180f0028fac5"
+        }
+      ],
+      "spdx": "Apache-2.0 OR BSD-2-Clause"
+    },
+    {
+      "name": "anyio",
+      "version": "4.16.0",
+      "metadata": {
+        "path": "/usr/local/lib/python3.10/dist-packages/anyio-4.16.0.dist-info/METADATA",
+        "sha256": "b184ac9cd097e2bb7f90d42799346cc91c276095d000d95d7f7ddd407d0c887e"
+      },
+      "notices": [
+        {
+          "path": "/usr/local/lib/python3.10/dist-packages/anyio-4.16.0.dist-info/licenses/LICENSE",
+          "sha256": "5361ac9dc58f2ef5fd2e9b09c68297c17f04950909bbc8023bdb82eacf22c2b0"
+        }
+      ],
+      "spdx": "MIT"
+    },
+    {
+      "name": "certifi",
+      "version": "2026.11.20",
+      "metadata": {
+        "path": "/usr/local/lib/python3.10/dist-packages/certifi-2026.11.20.dist-info/METADATA",
+        "sha256": "940f90089b8c6f2bbd0fa6e93a66634289853a5bc1453e9f9b88ae53859a2553"
+      },
+      "notices": [
+        {
+          "path": "/usr/local/lib/python3.10/dist-packages/certifi-2026.11.20.dist-info/licenses/LICENSE",
+          "sha256": "e93716da6b9c0d5a4a1df60fe695b370f0695603d21f6f83f053e42cfc10caf7"
+        }
+      ],
+      "license_field": "MPL-2.0"
+    },
+    {
+      "name": "exceptiongroup",
+      "version": "1.3.1",
+      "metadata": {
+        "path": "/usr/local/lib/python3.10/dist-packages/exceptiongroup-1.3.1.dist-info/METADATA",
+        "sha256": "81984a523a2f7a522ad12bea784a8bb85edec0805ebbd0fb4e350169a36dd802"
+      },
+      "notices": [
+        {
+          "path": "/usr/local/lib/python3.10/dist-packages/exceptiongroup-1.3.1.dist-info/licenses/LICENSE",
+          "sha256": "6e5070d765031e0ad403a1cbf90ae6d19a0228f802e320b7acff460aa72ed47c"
+        }
+      ]
+    },
+    {
+      "name": "h11",
+      "version": "0.16.0",
+      "metadata": {
+        "path": "/usr/local/lib/python3.10/dist-packages/h11-0.16.0.dist-info/METADATA",
+        "sha256": "28f326098ac09fcba79b8f180f96087c841fe2456215cb7b872a9c7d5cd19d64"
+      },
+      "notices": [
+        {
+          "path": "/usr/local/lib/python3.10/dist-packages/h11-0.16.0.dist-info/licenses/LICENSE.txt",
+          "sha256": "37db5bb85926db28a427a25867f10b1232003aea1be69ccb851138adb8e6f361"
+        }
+      ],
+      "license_field": "MIT"
+    },
+    {
+      "name": "httpcore",
+      "version": "1.0.9",
+      "metadata": {
+        "path": "/usr/local/lib/python3.10/dist-packages/httpcore-1.0.9.dist-info/METADATA",
+        "sha256": "fe2d4fda6199128978779e0cf27f3c045c531863fcdd987eacc74f3a18d41c21"
+      },
+      "notices": [
+        {
+          "path": "/usr/local/lib/python3.10/dist-packages/httpcore-1.0.9.dist-info/licenses/LICENSE.md",
+          "sha256": "fdcb59154c74cbaba16a11242f7740bea9f23d6feb5547917d8c5f94a80392a5"
+        }
+      ],
+      "spdx": "BSD-3-Clause"
+    },
+    {
+      "name": "httpx",
+      "version": "0.28.1",
+      "metadata": {
+        "path": "/usr/local/lib/python3.10/dist-packages/httpx-0.28.1.dist-info/METADATA",
+        "sha256": "febb9b0f8f3e80d57c8199c304f35c4336e8581d1d18d7983c92766b82793b25"
+      },
+      "notices": [
+        {
+          "path": "/usr/local/lib/python3.10/dist-packages/httpx-0.28.1.dist-info/licenses/LICENSE.md",
+          "sha256": "4ec59d544f12b5f539a3a716fd321ac58ccd8030b465221f2c880200cdf28d8d"
+        }
+      ],
+      "license_field": "BSD-3-Clause"
+    },
+    {
+      "name": "idna",
+      "version": "3.22",
+      "metadata": {
+        "path": "/usr/local/lib/python3.10/dist-packages/idna-3.22.dist-info/METADATA",
+        "sha256": "cd6f4b1f0b35d68da5da0e00fafbc5880c3624709bc4cf77759b34e3608e0416"
+      },
+      "notices": [
+        {
+          "path": "/usr/local/lib/python3.10/dist-packages/idna-3.22.dist-info/licenses/LICENSE.md",
+          "sha256": "1a9a4f0e3d479a27240ddd59a9137a66ab4a0f9dfdc8ca6188cc0bfd85187f04"
+        }
+      ],
+      "spdx": "BSD-3-Clause"
+    },
+    {
+      "name": "joblib",
+      "version": "1.5.3",
+      "metadata": {
+        "path": "/usr/local/lib/python3.10/dist-packages/joblib-1.5.3.dist-info/METADATA",
+        "sha256": "cee9c60896ae4e7a965a840fbde50d111d2f8018f61201d1ed2e9fc3dd4883e6"
+      },
+      "notices": [
+        {
+          "path": "/usr/local/lib/python3.10/dist-packages/joblib-1.5.3.dist-info/licenses/LICENSE.txt",
+          "sha256": "42612911c1872c5e4b43f6ae0e8ee59467cd350332241cf72ce90640264fae6a"
+        }
+      ],
+      "spdx": "BSD-3-Clause"
+    },
+    {
+      "name": "lightgbm",
+      "version": "4.7.0",
+      "metadata": {
+        "path": "/usr/local/lib/python3.10/dist-packages/lightgbm-4.7.0.dist-info/METADATA",
+        "sha256": "5d4c523f458fa8998bff7dfccc81d5a163bac9c626281c2816c8bc446681a0c9"
+      },
+      "notices": [
+        {
+          "path": "/usr/local/lib/python3.10/dist-packages/lightgbm-4.7.0.dist-info/licenses/LICENSE",
+          "sha256": "ca70f15d841f7e76c8bbd284d25300cd4ae2ef1035e7e5252b13b73449464305"
+        }
+      ],
+      "spdx": "MIT"
+    },
+    {
+      "name": "narwhals",
+      "version": "2.30.0",
+      "metadata": {
+        "path": "/usr/local/lib/python3.10/dist-packages/narwhals-2.30.0.dist-info/METADATA",
+        "sha256": "c9d5df4fd1993c0c32d951cc3929b6e3203cf500aee40a58ff87ee01ec97eafe"
+      },
+      "notices": [
+        {
+          "path": "/usr/local/lib/python3.10/dist-packages/narwhals-2.30.0.dist-info/licenses/LICENSE.md",
+          "sha256": "811445f30147b8f0c9d444c9025fd528f9532c54b7b83f6e2368473dc91cfdf0"
+        }
+      ],
+      "spdx": "MIT"
+    },
+    {
+      "name": "numpy",
+      "version": "2.2.6",
+      "metadata": {
+        "path": "/usr/local/lib/python3.10/dist-packages/numpy-2.2.6.dist-info/METADATA",
+        "sha256": "22d648f53848429464ca643b40d73b49a920d47876fc77c395d4dca4e834904a"
+      },
+      "notices": [
+        {
+          "path": "/usr/local/lib/python3.10/dist-packages/numpy-2.2.6.dist-info/LICENSE.txt",
+          "sha256": "c002bd26de7dc7aa464250a0de063d58fe55974452e4389e5c21c350a820bf06"
+        }
+      ]
+    },
+    {
+      "name": "orjson",
+      "version": "3.13.0",
+      "metadata": {
+        "path": "/usr/local/lib/python3.10/dist-packages/orjson-3.13.0.dist-info/METADATA",
+        "sha256": "4b64a33cb3c47299ae9afe9919c67fb5159e89d086857a4fe74c727044c98612"
+      },
+      "notices": [
+        {
+          "path": "/usr/local/lib/python3.10/dist-packages/orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "path": "/usr/local/lib/python3.10/dist-packages/orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        },
+        {
+          "path": "/usr/local/lib/python3.10/dist-packages/orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+          "sha256": "66a3107d5ad6a058aab753eaac2047ccb2ed0e39465dd0fe5844da3e300d5172"
+        }
+      ],
+      "spdx": "MPL-2.0 AND (Apache-2.0 OR MIT)"
+    },
+    {
+      "name": "packaging",
+      "version": "26.2",
+      "metadata": {
+        "path": "/usr/local/lib/python3.10/dist-packages/packaging-26.2.dist-info/METADATA",
+        "sha256": "4f9cbcd7933415a4793f7767c98a2b6a512c823fc81c87337815705f230ecabf"
+      },
+      "notices": [
+        {
+          "path": "/usr/local/lib/python3.10/dist-packages/packaging-26.2.dist-info/licenses/LICENSE",
+          "sha256": "cad1ef5bd340d73e074ba614d26f7deaca5c7940c3d8c34852e65c4909686c48"
+        },
+        {
+          "path": "/usr/local/lib/python3.10/dist-packages/packaging-26.2.dist-info/licenses/LICENSE.APACHE",
+          "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+        },
+        {
+          "path": "/usr/local/lib/python3.10/dist-packages/packaging-26.2.dist-info/licenses/LICENSE.BSD",
+          "sha256": "b70e7e9b742f1cc6f948b34c16aa39ffece94196364bc88ff0d2180f0028fac5"
+        }
+      ],
+      "spdx": "Apache-2.0 OR BSD-2-Clause"
+    },
+    {
+      "name": "pandas",
+      "version": "2.3.3",
+      "metadata": {
+        "path": "/usr/local/lib/python3.10/dist-packages/pandas-2.3.3.dist-info/METADATA",
+        "sha256": "40ee953dc7ca155840b639a1881ff84578075187fce0ac20eeda55a7fa0d9a90"
+      },
+      "notices": [
+        {
+          "path": "/usr/local/lib/python3.10/dist-packages/pandas-2.3.3.dist-info/LICENSE",
+          "sha256": "1dea2e80ed1cbd0233f84cee4486b29689f133babaccf4d295e51c43051f3216"
+        }
+      ]
+    },
+    {
+      "name": "python-dateutil",
+      "version": "2.9.0.post0",
+      "metadata": {
+        "path": "/usr/local/lib/python3.10/dist-packages/python_dateutil-2.9.0.post0.dist-info/METADATA",
+        "sha256": "a9d436da322be808332f98d88325998e87cb693a678a9969feb4cfad729a6e93"
+      },
+      "notices": [
+        {
+          "path": "/usr/local/lib/python3.10/dist-packages/python_dateutil-2.9.0.post0.dist-info/LICENSE",
+          "sha256": "ba00f51a0d92823b5a1cde27d8b5b9d2321e67ed8da9bc163eff96d5e17e577e"
+        }
+      ],
+      "license_field": "Dual License"
+    },
+    {
+      "name": "scikit-learn",
+      "version": "1.7.2",
+      "metadata": {
+        "path": "/usr/local/lib/python3.10/dist-packages/scikit_learn-1.7.2.dist-info/METADATA",
+        "sha256": "a301770d816e5ef5e2a262886115f1e6002637324f3bfe73f92378897dea8c63"
+      },
+      "notices": [
+        {
+          "path": "/usr/local/lib/python3.10/dist-packages/scikit_learn-1.7.2.dist-info/licenses/COPYING",
+          "sha256": "fde6cdc0a86c65a845af17086f964f7a38d934467b7f36203894af30ecee7640"
+        }
+      ],
+      "spdx": "BSD-3-Clause"
+    },
+    {
+      "name": "scipy",
+      "version": "1.15.3",
+      "metadata": {
+        "path": "/usr/local/lib/python3.10/dist-packages/scipy-1.15.3.dist-info/METADATA",
+        "sha256": "c75caf32b67a13a9fc16aacf993a8bb883b7a69744ffe77cbbd4f3bfbad28f3d"
+      },
+      "notices": [
+        {
+          "path": "/usr/local/lib/python3.10/dist-packages/scipy-1.15.3.dist-info/LICENSE.txt",
+          "sha256": "828cb9a7369c0a9f633ce7c10023f8d822f0f76b54ce25c723361d45b088879a"
+        }
+      ]
+    },
+    {
+      "name": "threadpoolctl",
+      "version": "3.6.0",
+      "metadata": {
+        "path": "/usr/local/lib/python3.10/dist-packages/threadpoolctl-3.6.0.dist-info/METADATA",
+        "sha256": "a45df8d07ea1883d772183a501d7d526076aa70dfcfddb276a2cbdc04def5341"
+      },
+      "notices": [
+        {
+          "path": "/usr/local/lib/python3.10/dist-packages/threadpoolctl-3.6.0.dist-info/licenses/LICENSE",
+          "sha256": "81ac619075248b06e53660b652d10e485f4675f5d0ae0f97ea22370da1f7e23b"
+        }
+      ],
+      "license_field": "BSD-3-Clause"
+    },
+    {
+      "name": "typing_extensions",
+      "version": "4.16.0",
+      "metadata": {
+        "path": "/usr/local/lib/python3.10/dist-packages/typing_extensions-4.16.0.dist-info/METADATA",
+        "sha256": "b05084ca1d50879865178d9fff9fabeab61bdfb1f361bfbde95421ffc8f9be46"
+      },
+      "notices": [
+        {
+          "path": "/usr/local/lib/python3.10/dist-packages/typing_extensions-4.16.0.dist-info/licenses/LICENSE",
+          "sha256": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf"
+        }
+      ],
+      "spdx": "PSF-2.0"
+    },
+    {
+      "name": "tzdata",
+      "version": "2026.2",
+      "metadata": {
+        "path": "/usr/local/lib/python3.10/dist-packages/tzdata-2026.2.dist-info/METADATA",
+        "sha256": "1f197d996db42bf40a79d3578084963f6204506dfee9809af81586dbb9607061"
+      },
+      "notices": [
+        {
+          "path": "/usr/local/lib/python3.10/dist-packages/tzdata-2026.2.dist-info/licenses/LICENSE",
+          "sha256": "33e8e5002d3512d3fcc2282b995e6bad9d334781b9c5ac31843f404900e1f3b4"
+        },
+        {
+          "path": "/usr/local/lib/python3.10/dist-packages/tzdata-2026.2.dist-info/licenses/licenses/LICENSE_APACHE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        }
+      ],
+      "license_field": "Apache-2.0"
+    },
+    {
+      "name": "zstandard",
+      "version": "0.25.0",
+      "metadata": {
+        "path": "/usr/local/lib/python3.10/dist-packages/zstandard-0.25.0.dist-info/METADATA",
+        "sha256": "03d37736b26b9ae48451dd17026d93dffbd252fb708c1a2a9ae1be0c0966de92"
+      },
+      "notices": [
+        {
+          "path": "/usr/local/lib/python3.10/dist-packages/zstandard-0.25.0.dist-info/licenses/LICENSE",
+          "sha256": "788fe85e53724a40b299051c4abc9cf74d42b27e7968325b80891c25f79adb4b"
+        }
+      ],
+      "spdx": "BSD-3-Clause"
+    }
+  ],
+  "ubuntu_package_sources": [
+    {
+      "name": "binutils",
+      "version": "2.38-4ubuntu2.14",
+      "copyright": {
+        "path": "/usr/local/share/jev-runtime/licenses/binutils/copyright",
+        "sha256": "677c595f0afa160e1021627e7dcdcd1eb1741963b58d6cdf706eb3bacf9a9297"
+      }
+    },
+    {
+      "name": "binutils-x86-64-linux-gnu",
+      "version": "2.38-4ubuntu2.14",
+      "copyright": {
+        "path": "/usr/local/share/jev-runtime/licenses/binutils-x86-64-linux-gnu/copyright",
+        "sha256": "677c595f0afa160e1021627e7dcdcd1eb1741963b58d6cdf706eb3bacf9a9297"
+      }
+    },
+    {
+      "name": "cpp",
+      "version": "4:11.2.0-1ubuntu1",
+      "copyright": {
+        "path": "/usr/local/share/jev-runtime/licenses/cpp/copyright",
+        "sha256": "156004744edbf17a975f0004ac4a9295b160ab403d646c445235711255ca9ff8"
+      }
+    },
+    {
+      "name": "cpp-11",
+      "version": "11.4.0-1ubuntu1~22.04.5",
+      "copyright": {
+        "path": "/usr/local/share/jev-runtime/licenses/cpp-11/copyright",
+        "sha256": "c2ff6bea4ff8eb81e93a10878e3a03db5015051b32272b363a6f23d3b86b11a2"
+      }
+    },
+    {
+      "name": "g++",
+      "version": "4:11.2.0-1ubuntu1",
+      "copyright": {
+        "path": "/usr/local/share/jev-runtime/licenses/g++/copyright",
+        "sha256": "156004744edbf17a975f0004ac4a9295b160ab403d646c445235711255ca9ff8"
+      }
+    },
+    {
+      "name": "g++-11",
+      "version": "11.4.0-1ubuntu1~22.04.5",
+      "copyright": {
+        "path": "/usr/local/share/jev-runtime/licenses/g++-11/copyright",
+        "sha256": "c2ff6bea4ff8eb81e93a10878e3a03db5015051b32272b363a6f23d3b86b11a2"
+      }
+    },
+    {
+      "name": "gcc",
+      "version": "4:11.2.0-1ubuntu1",
+      "copyright": {
+        "path": "/usr/local/share/jev-runtime/licenses/gcc/copyright",
+        "sha256": "156004744edbf17a975f0004ac4a9295b160ab403d646c445235711255ca9ff8"
+      }
+    },
+    {
+      "name": "gcc-11",
+      "version": "11.4.0-1ubuntu1~22.04.5",
+      "copyright": {
+        "path": "/usr/local/share/jev-runtime/licenses/gcc-11/copyright",
+        "sha256": "c2ff6bea4ff8eb81e93a10878e3a03db5015051b32272b363a6f23d3b86b11a2"
+      }
+    },
+    {
+      "name": "libbinutils:amd64",
+      "version": "2.38-4ubuntu2.14",
+      "copyright": {
+        "path": "/usr/local/share/jev-runtime/licenses/libbinutils/copyright",
+        "sha256": "677c595f0afa160e1021627e7dcdcd1eb1741963b58d6cdf706eb3bacf9a9297"
+      }
+    },
+    {
+      "name": "libc6-dev:amd64",
+      "version": "2.35-0ubuntu3.19",
+      "copyright": {
+        "path": "/usr/local/share/jev-runtime/licenses/libc6-dev/copyright",
+        "sha256": "d3c95b56fa33e28b57860580f0baf4e4f4de2a268a2b80f1d031a5191bade265"
+      }
+    },
+    {
+      "name": "libcom-err2:amd64",
+      "version": "1.46.5-2ubuntu1.2",
+      "copyright": {
+        "path": "/usr/local/share/jev-runtime/licenses/libcom-err2/copyright",
+        "sha256": "9e3a4384b6d8d2358d44103f62bcd948328b3f8a63a1a6baa66abeb43302d581"
+      }
+    },
+    {
+      "name": "libcrypt-dev:amd64",
+      "version": "1:4.4.27-1",
+      "copyright": {
+        "path": "/usr/local/share/jev-runtime/licenses/libcrypt-dev/copyright",
+        "sha256": "5a5e7ca0e9f3f9679977e3a3e9ede45ad92885a3297ea78e766979f9866c5a16"
+      }
+    },
+    {
+      "name": "libctf0:amd64",
+      "version": "2.38-4ubuntu2.14",
+      "copyright": {
+        "path": "/usr/local/share/jev-runtime/licenses/libctf0/copyright",
+        "sha256": "677c595f0afa160e1021627e7dcdcd1eb1741963b58d6cdf706eb3bacf9a9297"
+      }
+    },
+    {
+      "name": "libexpat1:amd64",
+      "version": "2.4.7-1ubuntu0.13",
+      "copyright": {
+        "path": "/usr/local/share/jev-runtime/licenses/libexpat1/copyright",
+        "sha256": "60919fe1a156395ff14511bb6ff79756c50ade2fff59ac60c9bae1d8a7fe6292"
+      }
+    },
+    {
+      "name": "libgcc-11-dev:amd64",
+      "version": "11.4.0-1ubuntu1~22.04.5",
+      "copyright": {
+        "path": "/usr/local/share/jev-runtime/licenses/libgcc-11-dev/copyright",
+        "sha256": "c2ff6bea4ff8eb81e93a10878e3a03db5015051b32272b363a6f23d3b86b11a2"
+      }
+    },
+    {
+      "name": "libgdbm6:amd64",
+      "version": "1.23-1",
+      "copyright": {
+        "path": "/usr/local/share/jev-runtime/licenses/libgdbm6/copyright",
+        "sha256": "8bea8cf2f94cd8b37a0b8b3a2b974122b9194c1165e6ad508e366c74679e8817"
+      }
+    },
+    {
+      "name": "libgomp1:amd64",
+      "version": "12.3.0-1ubuntu1~22.04.5",
+      "copyright": {
+        "path": "/usr/local/share/jev-runtime/licenses/libgomp1/copyright",
+        "sha256": "da8191658b3452ce9caf31638ba61dab31a38c619fa39df119812e050f592fd3"
+      }
+    },
+    {
+      "name": "libgssapi-krb5-2:amd64",
+      "version": "1.19.2-2ubuntu0.12",
+      "copyright": {
+        "path": "/usr/local/share/jev-runtime/licenses/libgssapi-krb5-2/copyright",
+        "sha256": "4a2d321ab57260e8de4b67bde8cff76c07d28be69c2d8b22dfc2bfa42f5c41b9"
+      }
+    },
+    {
+      "name": "libisl23:amd64",
+      "version": "0.24-2build1",
+      "copyright": {
+        "path": "/usr/local/share/jev-runtime/licenses/libisl23/copyright",
+        "sha256": "fb1ea085945df53c756939eecf5d9bf4072316538bc3b314a5408350b679a637"
+      }
+    },
+    {
+      "name": "libk5crypto3:amd64",
+      "version": "1.19.2-2ubuntu0.12",
+      "copyright": {
+        "path": "/usr/local/share/jev-runtime/licenses/libk5crypto3/copyright",
+        "sha256": "4a2d321ab57260e8de4b67bde8cff76c07d28be69c2d8b22dfc2bfa42f5c41b9"
+      }
+    },
+    {
+      "name": "libkeyutils1:amd64",
+      "version": "1.6.1-2ubuntu3",
+      "copyright": {
+        "path": "/usr/local/share/jev-runtime/licenses/libkeyutils1/copyright",
+        "sha256": "6ab5c541723d8211cab7ebc1643d53aa51c4863c1c838e4625d797ece9472ee8"
+      }
+    },
+    {
+      "name": "libkrb5-3:amd64",
+      "version": "1.19.2-2ubuntu0.12",
+      "copyright": {
+        "path": "/usr/local/share/jev-runtime/licenses/libkrb5-3/copyright",
+        "sha256": "4a2d321ab57260e8de4b67bde8cff76c07d28be69c2d8b22dfc2bfa42f5c41b9"
+      }
+    },
+    {
+      "name": "libkrb5support0:amd64",
+      "version": "1.19.2-2ubuntu0.12",
+      "copyright": {
+        "path": "/usr/local/share/jev-runtime/licenses/libkrb5support0/copyright",
+        "sha256": "4a2d321ab57260e8de4b67bde8cff76c07d28be69c2d8b22dfc2bfa42f5c41b9"
+      }
+    },
+    {
+      "name": "libmpc3:amd64",
+      "version": "1.2.1-2build1",
+      "copyright": {
+        "path": "/usr/local/share/jev-runtime/licenses/libmpc3/copyright",
+        "sha256": "80763e4cca3963670637b98abff467ee09b83d1737d683ad5ccfb1e919bea94b"
+      }
+    },
+    {
+      "name": "libmpdec3:amd64",
+      "version": "2.5.1-2build2",
+      "copyright": {
+        "path": "/usr/local/share/jev-runtime/licenses/libmpdec3/copyright",
+        "sha256": "be6dc763ac497102bbece71c0a83619ff538fd8e0ad43b8990c91bf323046228"
+      }
+    },
+    {
+      "name": "libmpfr6:amd64",
+      "version": "4.1.0-3build3",
+      "copyright": {
+        "path": "/usr/local/share/jev-runtime/licenses/libmpfr6/copyright",
+        "sha256": "c434a44e656a89e72b5cee13bba6719011e0899bfc626ab9c08205010ab2dbbe"
+      }
+    },
+    {
+      "name": "libncursesw6:amd64",
+      "version": "6.3-2ubuntu0.4",
+      "copyright": {
+        "path": "/usr/local/share/jev-runtime/licenses/libncursesw6/copyright",
+        "sha256": "f0974fb41778e23c94111ff90da0546de8971f8270c58877283d372e6bd7f17e"
+      }
+    },
+    {
+      "name": "libnsl2:amd64",
+      "version": "1.3.0-2build2",
+      "copyright": {
+        "path": "/usr/local/share/jev-runtime/licenses/libnsl2/copyright",
+        "sha256": "7d9c79b73fd956319a90cd210441498b225e00960352c4c6d447436481bb0eec"
+      }
+    },
+    {
+      "name": "libpython3.10-minimal:amd64",
+      "version": "3.10.12-1~22.04.19",
+      "copyright": {
+        "path": "/usr/local/share/jev-runtime/licenses/libpython3.10-minimal/copyright",
+        "sha256": "f1cbf908e1daa8789b389fdcf17811ed36b675d736b39a103591399861350382"
+      }
+    },
+    {
+      "name": "libpython3.10-stdlib:amd64",
+      "version": "3.10.12-1~22.04.19",
+      "copyright": {
+        "path": "/usr/local/share/jev-runtime/licenses/libpython3.10-stdlib/copyright",
+        "sha256": "f1cbf908e1daa8789b389fdcf17811ed36b675d736b39a103591399861350382"
+      }
+    },
+    {
+      "name": "libreadline8:amd64",
+      "version": "8.1.2-1",
+      "copyright": {
+        "path": "/usr/local/share/jev-runtime/licenses/libreadline8/copyright",
+        "sha256": "3a3174c995a17c797069650c273120b145bc26157eed25ad6bd1be18a25d1096"
+      }
+    },
+    {
+      "name": "libsqlite3-0:amd64",
+      "version": "3.37.2-2ubuntu0.10",
+      "copyright": {
+        "path": "/usr/local/share/jev-runtime/licenses/libsqlite3-0/copyright",
+        "sha256": "78e9df8f8153c91c762ec970b82d224ac4d30f05aa7773e7e17e268141e53873"
+      }
+    },
+    {
+      "name": "libstdc++-11-dev:amd64",
+      "version": "11.4.0-1ubuntu1~22.04.5",
+      "copyright": {
+        "path": "/usr/local/share/jev-runtime/licenses/libstdc++-11-dev/copyright",
+        "sha256": "c2ff6bea4ff8eb81e93a10878e3a03db5015051b32272b363a6f23d3b86b11a2"
+      }
+    },
+    {
+      "name": "libtirpc3:amd64",
+      "version": "1.3.2-2ubuntu0.1",
+      "copyright": {
+        "path": "/usr/local/share/jev-runtime/licenses/libtirpc3/copyright",
+        "sha256": "cffa5bbd80f3e38acf6ef3a0af73679b36c17f2eb3054c72d24b06b35eca1e03"
+      }
+    },
+    {
+      "name": "linux-libc-dev:amd64",
+      "version": "5.15.0-208.218",
+      "copyright": {
+        "path": "/usr/local/share/jev-runtime/licenses/linux-libc-dev/copyright",
+        "sha256": "4ab34baa23c94237ffef144c80348b982d2d8e814c46b3a6a3538a706ef26114"
+      }
+    },
+    {
+      "name": "python3-distutils",
+      "version": "3.10.8-1~22.04",
+      "copyright": {
+        "path": "/usr/local/share/jev-runtime/licenses/python3-distutils/copyright",
+        "sha256": "183860dfd4168e0608fb99fe53cef26088ba7275ce38a41e3c737d4217c0ccc1"
+      }
+    },
+    {
+      "name": "python3-gdbm:amd64",
+      "version": "3.10.8-1~22.04",
+      "copyright": {
+        "path": "/usr/local/share/jev-runtime/licenses/python3-gdbm/copyright",
+        "sha256": "183860dfd4168e0608fb99fe53cef26088ba7275ce38a41e3c737d4217c0ccc1"
+      }
+    },
+    {
+      "name": "python3-psutil",
+      "version": "5.9.0-1build1",
+      "copyright": {
+        "path": "/usr/local/share/jev-runtime/licenses/python3-psutil/copyright",
+        "sha256": "4c794eabd019b3b5c0043ae4c184c6ebd74c82d48220e0b48407fa6760b8f61c"
+      }
+    },
+    {
+      "name": "python3-six",
+      "version": "1.16.0-3ubuntu1",
+      "copyright": {
+        "path": "/usr/local/share/jev-runtime/licenses/python3-six/copyright",
+        "sha256": "e702e3573ce9351cb52823fc5e2123830489de8f8b54874851341fe22b4b793e"
+      }
+    },
+    {
+      "name": "python3-tz",
+      "version": "2022.1-1ubuntu0.22.04.1",
+      "copyright": {
+        "path": "/usr/local/share/jev-runtime/licenses/python3-tz/copyright",
+        "sha256": "2c63988f955ef74ef63e8ff755b6034de13a8e19d227e855d476f964face4747"
+      }
+    },
+    {
+      "name": "python3.10",
+      "version": "3.10.12-1~22.04.19",
+      "copyright": {
+        "path": "/usr/local/share/jev-runtime/licenses/python3.10/copyright",
+        "sha256": "f1cbf908e1daa8789b389fdcf17811ed36b675d736b39a103591399861350382"
+      }
+    },
+    {
+      "name": "python3.10-minimal",
+      "version": "3.10.12-1~22.04.19",
+      "copyright": {
+        "path": "/usr/local/share/jev-runtime/licenses/python3.10-minimal/copyright",
+        "sha256": "f1cbf908e1daa8789b389fdcf17811ed36b675d736b39a103591399861350382"
+      }
+    },
+    {
+      "name": "tzdata",
+      "version": "2026f-0ubuntu0.22.04.1",
+      "copyright": {
+        "path": "/usr/local/share/jev-runtime/licenses/tzdata/copyright",
+        "sha256": "a86faf1f08ae5f9f4274ec99cdbdd14e3332f28ce1561ba8121f6457e49d3fab"
+      }
+    }
+  ],
+  "other_notices": [
+    {
+      "path": "/opt/flide/lib/python3.11/LICENSE.txt",
+      "sha256": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf"
+    },
+    {
+      "path": "/opt/onejev/upstream/LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    }
+  ],
+  "verified_wheels": 94,
+  "ubuntu_source_packages": 43
+}

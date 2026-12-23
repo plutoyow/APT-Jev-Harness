@@ -1,0 +1,531 @@
+{
+  "aux_sha": "b1f22394b8a8595e851ea46ab8a815c27707b05da8d88b8b56ce88696a6c42cb",
+  "beta": [
+    0.1810668226417831,
+    8.735935665590814,
+    0.4334191937753257,
+    -0.7243181232372131,
+    2.327765570201713,
+    0.09642439140366649,
+    0.23716374353086025,
+    -0.27894330283850033,
+    -0.7291071466597746,
+    0.42368541261605375,
+    1.0021913599326884,
+    0.2950211064744827,
+    1.3084263404895056,
+    0.0,
+    -0.7419262661244119,
+    -0.6674038011350956,
+    -0.5663775342857935,
+    0.0,
+    -0.4051223924739986,
+    0.11621053991165962,
+    0.06485628273012504,
+    -0.052705461875562194,
+    0.4895036335037752,
+    0.01885416337994048,
+    -0.18800090292180144,
+    0.04723384245286054,
+    -0.22846908541890285,
+    -3.817129050671122e-06,
+    -0.668143946545732,
+    -0.5706717093510648,
+    -0.3970823269025803,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "bias": -4.275045431562308,
+  "calibration": {
+    "global": {
+      "cuts": {
+        "lr": 1.5090665179804903e-05,
+        "risk": 3.3844843333693674e-05,
+        "tree": 2.095958108730695e-05
+      }
+    },
+    "sources": {
+      "linux.audit": {
+        "active": false,
+        "cuts": {
+          "lr": 0.0,
+          "risk": 0.0,
+          "tree": 0.0
+        }
+      },
+      "linux.bash_history": {
+        "active": false,
+        "cuts": {
+          "lr": 9.684434734963134e-05,
+          "risk": 0.00017169493019141837,
+          "tree": 0.00012480286825440642
+        }
+      },
+      "linux.syslog": {
+        "active": false,
+        "cuts": {
+          "lr": 2.3111620112901464e-05,
+          "risk": 3.3844843333693674e-05,
+          "tree": 2.095958108730695e-05
+        }
+      },
+      "other": {
+        "active": false,
+        "cuts": {
+          "lr": 0.0,
+          "risk": 0.0,
+          "tree": 0.0
+        }
+      },
+      "web.access": {
+        "active": false,
+        "cuts": {
+          "lr": 1.5184664740518124e-05,
+          "risk": 6.0845364589201465e-05,
+          "tree": 4.600629520241189e-05
+        }
+      },
+      "windows.ecar": {
+        "active": true,
+        "cuts": {
+          "lr": 1.5090665179804903e-05,
+          "risk": 7.539478975138185e-05,
+          "tree": 4.5246001134950085e-05
+        }
+      },
+      "windows.security": {
+        "active": true,
+        "cuts": {
+          "lr": 1.849345467269963e-05,
+          "risk": 9.357534254306113e-05,
+          "tree": 4.865341812117024e-05
+        }
+      },
+      "windows.sysmon": {
+        "active": true,
+        "cuts": {
+          "lr": 1.9086703697412644e-05,
+          "risk": 7.347257567844658e-05,
+          "tree": 5.66050076396415e-05
+        }
+      },
+      "zeek.capture_loss": {
+        "active": false,
+        "cuts": {
+          "lr": 0.0,
+          "risk": 0.0,
+          "tree": 0.0
+        }
+      },
+      "zeek.conn": {
+        "active": true,
+        "cuts": {
+          "lr": 3.198437803917408e-05,
+          "risk": 0.00011973267996293424,
+          "tree": 0.00016330991090056637
+        }
+      },
+      "zeek.dce_rpc": {
+        "active": false,
+        "cuts": {
+          "lr": 0.0,
+          "risk": 0.0,
+          "tree": 0.0
+        }
+      },
+      "zeek.dhcp": {
+        "active": false,
+        "cuts": {
+          "lr": 0.0,
+          "risk": 0.0,
+          "tree": 0.0
+        }
+      },
+      "zeek.dns": {
+        "active": true,
+        "cuts": {
+          "lr": 9.2324256630733e-05,
+          "risk": 0.00018763780912265055,
+          "tree": 0.00013649019515815807
+        }
+      },
+      "zeek.files": {
+        "active": true,
+        "cuts": {
+          "lr": 0.0004264942224804273,
+          "risk": 0.00012183982318632467,
+          "tree": 0.00013985779290873288
+        }
+      },
+      "zeek.http": {
+        "active": true,
+        "cuts": {
+          "lr": 0.004951240138781541,
+          "risk": 0.0013157546252876525,
+          "tree": 0.0014014782672474532
+        }
+      },
+      "zeek.kerberos": {
+        "active": false,
+        "cuts": {
+          "lr": 0.0,
+          "risk": 0.0,
+          "tree": 0.0
+        }
+      },
+      "zeek.ldap": {
+        "active": false,
+        "cuts": {
+          "lr": 0.0,
+          "risk": 0.0,
+          "tree": 0.0
+        }
+      },
+      "zeek.ldap_search": {
+        "active": false,
+        "cuts": {
+          "lr": 0.0,
+          "risk": 0.0,
+          "tree": 0.0
+        }
+      },
+      "zeek.mysql": {
+        "active": false,
+        "cuts": {
+          "lr": 0.0,
+          "risk": 0.0,
+          "tree": 0.0
+        }
+      },
+      "zeek.ntlm": {
+        "active": false,
+        "cuts": {
+          "lr": 0.0,
+          "risk": 0.0,
+          "tree": 0.0
+        }
+      },
+      "zeek.ntp": {
+        "active": false,
+        "cuts": {
+          "lr": 0.0,
+          "risk": 0.0,
+          "tree": 0.0
+        }
+      },
+      "zeek.ocsp": {
+        "active": false,
+        "cuts": {
+          "lr": 0.002860859003829957,
+          "risk": 0.0039040888886973436,
+          "tree": 0.003187409168163633
+        }
+      },
+      "zeek.pe": {
+        "active": false,
+        "cuts": {
+          "lr": 0.00815468636444198,
+          "risk": 0.012052442427781779,
+          "tree": 0.012090103662309623
+        }
+      },
+      "zeek.quic": {
+        "active": false,
+        "cuts": {
+          "lr": 0.0,
+          "risk": 0.0,
+          "tree": 0.0
+        }
+      },
+      "zeek.redis": {
+        "active": false,
+        "cuts": {
+          "lr": 0.0,
+          "risk": 0.0,
+          "tree": 0.0
+        }
+      },
+      "zeek.smb_files": {
+        "active": false,
+        "cuts": {
+          "lr": 0.0,
+          "risk": 0.0,
+          "tree": 0.0
+        }
+      },
+      "zeek.smb_mapping": {
+        "active": false,
+        "cuts": {
+          "lr": 0.0,
+          "risk": 0.0,
+          "tree": 0.0
+        }
+      },
+      "zeek.smtp": {
+        "active": false,
+        "cuts": {
+          "lr": 0.0021521615617972737,
+          "risk": 0.003219923572985793,
+          "tree": 0.0033867932074318832
+        }
+      },
+      "zeek.ssh": {
+        "active": false,
+        "cuts": {
+          "lr": 0.0,
+          "risk": 0.0,
+          "tree": 0.0
+        }
+      },
+      "zeek.ssl": {
+        "active": true,
+        "cuts": {
+          "lr": 0.0003380908789941156,
+          "risk": 0.00015683366190185531,
+          "tree": 0.0001649255816464065
+        }
+      },
+      "zeek.weird": {
+        "active": false,
+        "cuts": {
+          "lr": 0.0,
+          "risk": 0.0,
+          "tree": 0.0
+        }
+      },
+      "zeek.x509": {
+        "active": true,
+        "cuts": {
+          "lr": 0.0011587516130404595,
+          "risk": 0.00048463763406454946,
+          "tree": 0.0007741101831953449
+        }
+      }
+    }
+  },
+  "columns": [
+    "missing_history",
+    "j_logit",
+    "text_logit",
+    "j",
+    "text",
+    "count",
+    "common",
+    "family",
+    "new",
+    "unseen_common",
+    "unseen_family",
+    "low",
+    "high",
+    "other",
+    "windows_ecar",
+    "windows_security",
+    "windows_sysmon",
+    "linux_audit",
+    "linux_syslog",
+    "linux_bash_history",
+    "web_access",
+    "zeek_conn",
+    "zeek_dns",
+    "zeek_http",
+    "zeek_files",
+    "zeek_ssl",
+    "zeek_x509",
+    "zeek_dhcp",
+    "zeek_ocsp",
+    "zeek_smtp",
+    "zeek_pe",
+    "zeek_dce_rpc",
+    "zeek_redis",
+    "zeek_capture_loss",
+    "zeek_ntp",
+    "zeek_ldap_search",
+    "zeek_ldap",
+    "zeek_kerberos",
+    "zeek_ssh",
+    "zeek_smb_mapping",
+    "zeek_weird",
+    "zeek_smb_files",
+    "zeek_quic",
+    "zeek_mysql",
+    "zeek_ntlm",
+    "audit_ctx_audit",
+    "audit_ctx_host",
+    "audit_ctx_serial",
+    "audit_ctx_joinable",
+    "audit_ctx_subject",
+    "audit_ctx_success",
+    "audit_ctx_priv_change",
+    "audit_ctx_sensitive",
+    "audit_ctx_repeat",
+    "audit_ctx_span_s",
+    "audit_ctx_regular",
+    "audit_ctx_strength",
+    "conn_ctx_valid",
+    "conn_ctx_duration_unknown",
+    "conn_ctx_rej",
+    "conn_ctx_fail",
+    "conn_ctx_sf",
+    "conn_ctx_edge_1m",
+    "conn_ctx_edge_5m",
+    "conn_ctx_edge_60m",
+    "conn_ctx_targets_5m",
+    "conn_ctx_ports_5m",
+    "conn_ctx_new_edge",
+    "conn_ctx_new_actor",
+    "conn_ctx_new_service",
+    "conn_ctx_service_changed",
+    "conn_ctx_fail_frac",
+    "conn_ctx_success_frac",
+    "conn_ctx_after_failure",
+    "conn_ctx_gap_s",
+    "conn_ctx_span_s",
+    "conn_ctx_gap_cv",
+    "conn_ctx_persistent",
+    "conn_ctx_stable",
+    "dns_ctx_clock",
+    "dns_ctx_query",
+    "dns_ctx_typed",
+    "dns_ctx_ok",
+    "dns_ctx_ordinary_type",
+    "dns_ctx_name_len",
+    "dns_ctx_labels",
+    "dns_ctx_actor",
+    "dns_ctx_resolver",
+    "dns_ctx_five",
+    "dns_ctx_peer",
+    "dns_ctx_ambiguous",
+    "dns_ctx_uid",
+    "dns_ctx_proc_peer",
+    "dns_ctx_prior",
+    "dns_ctx_span",
+    "dns_ctx_gap",
+    "dns_ctx_success",
+    "dns_ctx_resolver_seen",
+    "dns_ctx_resolver_success",
+    "dns_ctx_stable",
+    "process_ctx_valid",
+    "process_ctx_host",
+    "process_ctx_guid",
+    "process_ctx_image",
+    "process_ctx_user",
+    "process_ctx_target",
+    "process_ctx_create",
+    "process_ctx_stop",
+    "process_ctx_file",
+    "process_ctx_registry",
+    "process_ctx_module",
+    "process_ctx_linked",
+    "process_ctx_pid_match",
+    "process_ctx_parent",
+    "process_ctx_conflict",
+    "process_ctx_age_s",
+    "process_ctx_actor_n",
+    "process_ctx_role_n",
+    "process_ctx_same_n",
+    "process_ctx_gap_s",
+    "process_ctx_span_s",
+    "process_ctx_repeat",
+    "process_ctx_stable"
+  ],
+  "ctx_sha": "b49f466963f14f681bfc7ffef26d28d86969a1178e095dd73ff57ece92a6c364",
+  "names": [
+    "missing_history",
+    "j_logit",
+    "text_logit",
+    "j",
+    "text",
+    "count",
+    "common",
+    "family",
+    "new",
+    "unseen_common",
+    "unseen_family",
+    "low",
+    "high",
+    "other",
+    "windows_ecar",
+    "windows_security",
+    "windows_sysmon",
+    "linux_audit",
+    "linux_syslog",
+    "linux_bash_history",
+    "web_access",
+    "zeek_conn",
+    "zeek_dns",
+    "zeek_http",
+    "zeek_files",
+    "zeek_ssl",
+    "zeek_x509",
+    "zeek_dhcp",
+    "zeek_ocsp",
+    "zeek_smtp",
+    "zeek_pe",
+    "zeek_dce_rpc",
+    "zeek_redis",
+    "zeek_capture_loss",
+    "zeek_ntp",
+    "zeek_ldap_search",
+    "zeek_ldap",
+    "zeek_kerberos",
+    "zeek_ssh",
+    "zeek_smb_mapping",
+    "zeek_weird",
+    "zeek_smb_files",
+    "zeek_quic",
+    "zeek_mysql",
+    "zeek_ntlm"
+  ],
+  "rules": {
+    "guard": {
+      "lr": 1.5184664740518124e-05,
+      "tree": 4.600629520241189e-05
+    }
+  },
+  "supported": [
+    false,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ]
+}
